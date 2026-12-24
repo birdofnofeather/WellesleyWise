@@ -1,0 +1,12 @@
+{
+ "north": 42.334,
+ "south": 42.264,
+ "west": -71.336,
+ "east": -71.222,
+ "width": 2400,
+ "height": 1992,
+ "meters_per_pixel": 3.903,
+ "formula": "x = (lng - west) / (east - west) * width; y = (north - lat) / (north - south) * height",
+ "credit": "© OpenStreetMap contributors",
+ "credit_url": "https://www.openstreetmap.org/copyright"
+}

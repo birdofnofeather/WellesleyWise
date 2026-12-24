@@ -1,0 +1,4619 @@
+[
+ {
+  "id": "wel_0025",
+  "local": {
+   "large": "/images/large/wel_0025.webp",
+   "small": "/images/small/wel_0025.webp",
+   "width": 1920,
+   "height": 1455,
+   "large_kb": 334,
+   "small_kb": 47,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Last_sale_of_real_estate_in_Bostonville%2C_at_public_auction%2C_on_Monday_next_Oct._10%2C_1853%2C_at_1_oclock%2C_p.m._%283855462695%29.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Last_sale_of_real_estate_in_Bostonville%2C_at_public_auction%2C_on_Monday_next_Oct._10%2C_1853%2C_at_1_oclock%2C_p.m._%283855462695%29.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Auction notice and plan for Bostonville, 1853",
+  "author": "Norman B. Leventhal Map Center, Boston Public Library",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Last_sale_of_real_estate_in_Bostonville%2C_at_public_auction%2C_on_Monday_next_Oct._10%2C_1853%2C_at_1_oclock%2C_p.m._%283855462695%29.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Norman B. Leventhal Map Center, Boston Public Library, CC BY 2.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0049",
+  "local": {
+   "large": "/images/large/wel_0049.webp",
+   "small": "/images/small/wel_0049.webp",
+   "width": 1280,
+   "height": 739,
+   "large_kb": 49,
+   "small_kb": 12,
+   "cropped": false,
+   "first_view": "center"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Boston_water_works%2C_Sudbury_River_Conduit%2C_1876%2C_Section_10%2C_Waban_Valley_bridge%2C_view_of_centering_%22arch_B%22%2C_by_Barritt%2C_William%2C_b._ca._1822.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Boston_water_works%2C_Sudbury_River_Conduit%2C_1876%2C_Section_10%2C_Waban_Valley_bridge%2C_view_of_centering_%22arch_B%22%2C_by_Barritt%2C_William%2C_b._ca._1822.jpg?width=500",
+   "max_width": null,
+   "first_view": "center"
+  },
+  "caption": "Wooden support for \"arch B\" of the Waban Valley bridge, 1876",
+  "author": "William Barritt",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Boston_water_works%2C_Sudbury_River_Conduit%2C_1876%2C_Section_10%2C_Waban_Valley_bridge%2C_view_of_centering_%22arch_B%22%2C_by_Barritt%2C_William%2C_b._ca._1822.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "William Barritt, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0050",
+  "local": {
+   "large": "/images/large/wel_0050.webp",
+   "small": "/images/small/wel_0050.webp",
+   "width": 1024,
+   "height": 680,
+   "large_kb": 125,
+   "small_kb": 46,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/CochituateAqueduct_1848BenchCedarStreetWellesley.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/CochituateAqueduct_1848BenchCedarStreetWellesley.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Cochituate Aqueduct at Cedar Street, with its 1848 stone",
+  "author": "Magicpiano",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:CochituateAqueduct_1848BenchCedarStreetWellesley.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Magicpiano, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0075",
+  "local": {
+   "large": "/images/large/wel_0075.webp",
+   "small": "/images/small/wel_0075.webp",
+   "width": 1280,
+   "height": 681,
+   "large_kb": 110,
+   "small_kb": 22,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Chamois_Gateway%2C_Norino_tower_and_the_Black_and_Gold_stable%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Chamois_Gateway%2C_Norino_tower_and_the_Black_and_Gold_stable%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Chamois Gateway, Norino Tower and the black and gold stable, Ridge Hill Farms",
+  "author": "Robert N. Dennis Collection of Stereoscopic Views",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Chamois_Gateway%2C_Norino_tower_and_the_Black_and_Gold_stable%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Robert N. Dennis Collection of Stereoscopic Views, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0098",
+  "local": {
+   "large": "/images/large/wel_0098.webp",
+   "small": "/images/small/wel_0098.webp",
+   "width": 1920,
+   "height": 1517,
+   "large_kb": 239,
+   "small_kb": 29,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Map_of_the_town_of_Needham%2C_Norfolk_County%2C_Mass._%283856491054%29.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Map_of_the_town_of_Needham%2C_Norfolk_County%2C_Mass._%283856491054%29.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Henry F. Walling's map of Needham, 1856.",
+  "author": "Henry Francis Walling, 1856. Norman B. Leventhal Map Center, Boston Public Library",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Map_of_the_town_of_Needham%2C_Norfolk_County%2C_Mass._%283856491054%29.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Henry Francis Walling, 1856. Norman B. Leventhal Map Center, Boston Public Library, CC BY 2.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0099",
+  "local": {
+   "large": "/images/large/wel_0099.webp",
+   "small": "/images/small/wel_0099.webp",
+   "width": 1280,
+   "height": 1019,
+   "large_kb": 273,
+   "small_kb": 79,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Historic_American_Buildings_Survey%2C_Arthur_C._Haskell%2C_Photographer._1936_%28b%29_Ext-General_view%2C_East_Front._-_Ellis_Stone_Barn%2C_Boylston_Street%2C_Wellesley%2C_Norfolk_County%2C_MA_HABS_MASS%2C11-WEL%2C1-2.tif?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Historic_American_Buildings_Survey%2C_Arthur_C._Haskell%2C_Photographer._1936_%28b%29_Ext-General_view%2C_East_Front._-_Ellis_Stone_Barn%2C_Boylston_Street%2C_Wellesley%2C_Norfolk_County%2C_MA_HABS_MASS%2C11-WEL%2C1-2.tif?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Ellis stone storehouse, 1936.",
+  "author": "Arthur C. Haskell, Historic American Buildings Survey, Library of Congress",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey%2C_Arthur_C._Haskell%2C_Photographer._1936_%28b%29_Ext-General_view%2C_East_Front._-_Ellis_Stone_Barn%2C_Boylston_Street%2C_Wellesley%2C_Norfolk_County%2C_MA_HABS_MASS%2C11-WEL%2C1-2.tif",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Arthur C. Haskell, Historic American Buildings Survey, Library of Congress, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0100",
+  "local": {
+   "large": "/images/large/wel_0100.webp",
+   "small": "/images/small/wel_0100.webp",
+   "width": 1280,
+   "height": 653,
+   "large_kb": 97,
+   "small_kb": 26,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Boston_water_works%2C_Sudbury_River_Conduit%2C_Section_10%2C_Waban_Valley_bridge%2C_view_looking_west_shows_pier_no._2_and_the_pile_foundations_for_pier_no._3%2C_by_Edwin_N._Peabody.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Boston_water_works%2C_Sudbury_River_Conduit%2C_Section_10%2C_Waban_Valley_bridge%2C_view_looking_west_shows_pier_no._2_and_the_pile_foundations_for_pier_no._3%2C_by_Edwin_N._Peabody.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Pier 2 and the pile foundations for pier 3 of the Waban Valley bridge.",
+  "author": "Edwin N. Peabody, 1870s. New York Public Library",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Boston_water_works%2C_Sudbury_River_Conduit%2C_Section_10%2C_Waban_Valley_bridge%2C_view_looking_west_shows_pier_no._2_and_the_pile_foundations_for_pier_no._3%2C_by_Edwin_N._Peabody.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Edwin N. Peabody, 1870s. New York Public Library, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0124",
+  "local": {
+   "large": "/images/large/wel_0124.webp",
+   "small": "/images/small/wel_0124.webp",
+   "width": 280,
+   "height": 280,
+   "large_kb": 15,
+   "small_kb": 15,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Seal_of_Wellesley%2C_Massachusetts.png?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Seal_of_Wellesley%2C_Massachusetts.png?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The seal of the Town of Wellesley.",
+  "author": "Town of Wellesley",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Seal_of_Wellesley%2C_Massachusetts.png",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Town of Wellesley, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0125",
+  "local": {
+   "large": "/images/large/wel_0125.webp",
+   "small": "/images/small/wel_0125.webp",
+   "width": 464,
+   "height": 317,
+   "large_kb": 21,
+   "small_kb": 20,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/1899_Wellesley_public_library_Massachusetts.png?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/1899_Wellesley_public_library_Massachusetts.png?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Wellesley Town Hall, with the public library, in 1899.",
+  "author": "Free Public Library Commission of Massachusetts, 1899",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:1899_Wellesley_public_library_Massachusetts.png",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Free Public Library Commission of Massachusetts, 1899, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0149",
+  "local": {
+   "large": "/images/large/wel_0149.webp",
+   "small": "/images/small/wel_0149.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 222,
+   "small_kb": 54,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_Free_Library_Fells_Branch%2C_May_2017.JPG?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_Free_Library_Fells_Branch%2C_May_2017.JPG?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Fells Branch Library on Weston Road, 2017.",
+  "author": "Pi.1415926535",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wellesley_Free_Library_Fells_Branch%2C_May_2017.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Pi.1415926535, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0150",
+  "local": {
+   "large": "/images/large/wel_0150.webp",
+   "small": "/images/small/wel_0150.webp",
+   "width": 1200,
+   "height": 1211,
+   "large_kb": 163,
+   "small_kb": 61,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Intermediate_Building_Wellesley_MA_01.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Intermediate_Building_Wellesley_MA_01.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The 1890s high school, which became apartments for older adults.",
+  "author": "Jameslwoodward",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Intermediate_Building_Wellesley_MA_01.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Jameslwoodward, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0174",
+  "local": {
+   "large": "/images/large/wel_0174.webp",
+   "small": "/images/small/wel_0174.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 332,
+   "small_kb": 74,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Fuller_Brook_Park.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Fuller_Brook_Park.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Fuller Brook Park, 2013.",
+  "author": "Summerofbrad",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Fuller_Brook_Park.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Summerofbrad, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0175",
+  "local": {
+   "large": "/images/large/wel_0175.webp",
+   "small": "/images/small/wel_0175.webp",
+   "width": 1280,
+   "height": 680,
+   "large_kb": 266,
+   "small_kb": 70,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_MA_Town_Hall_01.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_MA_Town_Hall_01.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Wellesley Town Hall.",
+  "author": "Jameslwoodward",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wellesley_MA_Town_Hall_01.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Jameslwoodward, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0199",
+  "local": {
+   "large": "/images/large/wel_0199.webp",
+   "small": "/images/small/wel_0199.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 367,
+   "small_kb": 79,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac_Sprague_Memorial_Tower%2C_Wellesley_Hills_MA.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac_Sprague_Memorial_Tower%2C_Wellesley_Hills_MA.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Isaac Sprague Memorial Tower, Wellesley Hills, 2021.",
+  "author": "John Phelan",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Isaac_Sprague_Memorial_Tower%2C_Wellesley_Hills_MA.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "John Phelan, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0200",
+  "local": {
+   "large": "/images/large/wel_0200.webp",
+   "small": "/images/small/wel_0200.webp",
+   "width": 596,
+   "height": 372,
+   "large_kb": 14,
+   "small_kb": 13,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_Farms_station%2C_1904.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_Farms_station%2C_1904.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Wellesley Farms station, 1904.",
+  "author": "Charles Mulford Robinson, 1904",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wellesley_Farms_station%2C_1904.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Charles Mulford Robinson, 1904, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0224",
+  "local": {
+   "large": "/images/large/wel_0224.webp",
+   "small": "/images/small/wel_0224.webp",
+   "width": 1280,
+   "height": 681,
+   "large_kb": 139,
+   "small_kb": 25,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Hunnewell%27s_Italian_Gardens%2C_Wellesley%2C_Mass%2C_by_Littleton_View_Co..jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Hunnewell%27s_Italian_Gardens%2C_Wellesley%2C_Mass%2C_by_Littleton_View_Co..jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Hunnewell Italian Gardens, about 1870 to 1895",
+  "author": "Littleton View Co",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Hunnewell%27s_Italian_Gardens%2C_Wellesley%2C_Mass%2C_by_Littleton_View_Co..jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Littleton View Co, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0225",
+  "local": {
+   "large": "/images/large/wel_0225.webp",
+   "small": "/images/small/wel_0225.webp",
+   "width": 398,
+   "height": 194,
+   "large_kb": 12,
+   "small_kb": 12,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Historic_Hotel_Wellesley.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Historic_Hotel_Wellesley.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Hotel Wellesley, before 1892",
+  "author": "Unknown photographer",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Historic_Hotel_Wellesley.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Unknown photographer, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0249",
+  "local": {
+   "large": "/images/large/wel_0249.webp",
+   "small": "/images/small/wel_0249.webp",
+   "width": 1280,
+   "height": 1029,
+   "large_kb": 195,
+   "small_kb": 55,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Historic_American_Buildings_Survey%2C_Arthur_C._Haskell%2C_Photographer_1935_%28a%29_Ext_-_General_view_from_Southwest._-_William_H._Winn_House%2C_99_Pond_Road_%28moved_from_New_Bridge_Avenue_HABS_MASS%2C9-BURL%2C1-1.tif?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Historic_American_Buildings_Survey%2C_Arthur_C._Haskell%2C_Photographer_1935_%28a%29_Ext_-_General_view_from_Southwest._-_William_H._Winn_House%2C_99_Pond_Road_%28moved_from_New_Bridge_Avenue_HABS_MASS%2C9-BURL%2C1-1.tif?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The William H. Winn House in Burlington, 1935",
+  "author": "Arthur C. Haskell, Historic American Buildings Survey, Library of Congress",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey%2C_Arthur_C._Haskell%2C_Photographer_1935_%28a%29_Ext_-_General_view_from_Southwest._-_William_H._Winn_House%2C_99_Pond_Road_%28moved_from_New_Bridge_Avenue_HABS_MASS%2C9-BURL%2C1-1.tif",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Arthur C. Haskell, Historic American Buildings Survey, Library of Congress, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0250",
+  "local": {
+   "large": "/images/large/wel_0250.webp",
+   "small": "/images/small/wel_0250.webp",
+   "width": 1280,
+   "height": 813,
+   "large_kb": 299,
+   "small_kb": 57,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Hunnewell_Gardens%2C_on_the_shore_of_Lake_Waban%2C_Wellesley%2C_MA_%281909%29.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Hunnewell_Gardens%2C_on_the_shore_of_Lake_Waban%2C_Wellesley%2C_MA_%281909%29.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Hunnewell Gardens, postcard, 1909",
+  "author": "Metropolitan News Company",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Hunnewell_Gardens%2C_on_the_shore_of_Lake_Waban%2C_Wellesley%2C_MA_%281909%29.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Metropolitan News Company, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0274",
+  "local": {
+   "large": "/images/large/wel_0274.webp",
+   "small": "/images/small/wel_0274.webp",
+   "width": 668,
+   "height": 514,
+   "large_kb": 32,
+   "small_kb": 29,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/The_original_Babson_Institute_on_Abbott_Road_in_Wellesley%2C_Massachusetts.png?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/The_original_Babson_Institute_on_Abbott_Road_in_Wellesley%2C_Massachusetts.png?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The first home of the Babson Institute, on Abbott Road",
+  "author": "Chazzysosnazzy",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:The_original_Babson_Institute_on_Abbott_Road_in_Wellesley%2C_Massachusetts.png",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Chazzysosnazzy, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0275",
+  "local": {
+   "large": "/images/large/wel_0275.webp",
+   "small": "/images/small/wel_0275.webp",
+   "width": 1024,
+   "height": 680,
+   "large_kb": 151,
+   "small_kb": 67,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/DoverMA_ElmBank_CheneyRoadBridge1.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/DoverMA_ElmBank_CheneyRoadBridge1.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Bridge to Elm Bank, on the Wellesley and Dover border",
+  "author": "Magicpiano",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:DoverMA_ElmBank_CheneyRoadBridge1.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Magicpiano, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0299",
+  "local": {
+   "large": "/images/large/wel_0299.webp",
+   "small": "/images/small/wel_0299.webp",
+   "width": 1280,
+   "height": 814,
+   "large_kb": 394,
+   "small_kb": 68,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Elm_Bank%2C_Wellesley%2C_Mass_%2871320%29.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Elm_Bank%2C_Wellesley%2C_Mass_%2871320%29.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Elm Bank, postcard, about 1930 to 1945",
+  "author": "Tichnor Bros",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Elm_Bank%2C_Wellesley%2C_Mass_%2871320%29.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Tichnor Bros, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0300",
+  "local": {
+   "large": "/images/large/wel_0300.webp",
+   "small": "/images/small/wel_0300.webp",
+   "width": 1280,
+   "height": 666,
+   "large_kb": 78,
+   "small_kb": 21,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Pond_Road_and_Washington_Street_Wellesley_MA.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Pond_Road_and_Washington_Street_Wellesley_MA.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Fields at Hunnewell Farm, at Pond Road and Washington Street",
+  "author": "Jameslwoodward",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Pond_Road_and_Washington_Street_Wellesley_MA.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Jameslwoodward, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0324",
+  "local": {
+   "large": "/images/large/wel_0324.webp",
+   "small": "/images/small/wel_0324.webp",
+   "width": 1024,
+   "height": 680,
+   "large_kb": 127,
+   "small_kb": 53,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/WellesleyMA_WabanArches.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/WellesleyMA_WabanArches.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Waban Arches in 2011.",
+  "author": "Magicpiano",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:WellesleyMA_WabanArches.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Magicpiano, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0325",
+  "local": {
+   "large": "/images/large/wel_0325.webp",
+   "small": "/images/small/wel_0325.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 240,
+   "small_kb": 61,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Cordingly_Dam_and_Falls%2C_Wellesley_MA.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Cordingly_Dam_and_Falls%2C_Wellesley_MA.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Cordingly Dam in 2014.",
+  "author": "John Phelan",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Cordingly_Dam_and_Falls%2C_Wellesley_MA.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "John Phelan, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0349",
+  "local": {
+   "large": "/images/large/wel_0349.webp",
+   "small": "/images/small/wel_0349.webp",
+   "width": 825,
+   "height": 523,
+   "large_kb": 28,
+   "small_kb": 17,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Tupelo_Point_from_Lake_Waban_%28NBY_23134%29.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Tupelo_Point_from_Lake_Waban_%28NBY_23134%29.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Tupelo Point, seen from Lake Waban.",
+  "author": "Unknown author",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Tupelo_Point_from_Lake_Waban_%28NBY_23134%29.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Unknown author, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0350",
+  "local": {
+   "large": "/images/large/wel_0350.webp",
+   "small": "/images/small/wel_0350.webp",
+   "width": 1024,
+   "height": 680,
+   "large_kb": 151,
+   "small_kb": 62,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/WellesleyMA_WabanArchesBridgeTop.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/WellesleyMA_WabanArchesBridgeTop.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The top of the Waban Arches in 2011.",
+  "author": "Magicpiano",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:WellesleyMA_WabanArchesBridgeTop.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Magicpiano, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0374",
+  "local": {
+   "large": "/images/large/wel_0374.webp",
+   "small": "/images/small/wel_0374.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 224,
+   "small_kb": 51,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Finlay_Dam_Wellesley_2011.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Finlay_Dam_Wellesley_2011.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Finlay Dam in 2011.",
+  "author": "Antony-22",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Finlay_Dam_Wellesley_2011.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Antony-22, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0375",
+  "local": {
+   "large": "/images/large/wel_0375.webp",
+   "small": "/images/small/wel_0375.webp",
+   "width": 1024,
+   "height": 680,
+   "large_kb": 167,
+   "small_kb": 69,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/WellesleyMA_SudburyAqueduct_SiphonHouse.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/WellesleyMA_SudburyAqueduct_SiphonHouse.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "A pipe house on the Sudbury Aqueduct in 2014.",
+  "author": "Magicpiano",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:WellesleyMA_SudburyAqueduct_SiphonHouse.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Magicpiano, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0399",
+  "local": {
+   "large": "/images/large/wel_0399.webp",
+   "small": "/images/small/wel_0399.webp",
+   "width": 826,
+   "height": 524,
+   "large_kb": 25,
+   "small_kb": 15,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Sunset%2C_Lake_Waban_%28NBY_23092%29.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Sunset%2C_Lake_Waban_%28NBY_23092%29.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Sunset at Lake Waban.",
+  "author": "Unknown author",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Sunset%2C_Lake_Waban_%28NBY_23092%29.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Unknown author, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0400",
+  "local": {
+   "large": "/images/large/wel_0400.webp",
+   "small": "/images/small/wel_0400.webp",
+   "width": 1280,
+   "height": 974,
+   "large_kb": 167,
+   "small_kb": 35,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Sudbury_Department%2C_Cochituate_Aqueduct%2C_Cedar_Street_Bridge%2C_near_Walnut_Street%3B_with_tablet%2C_Wellesley%2C_Mass.%2C_Apr._28%2C_1910_-_DPLA_-_2feea8e9d7696e3fb0ec420d680655d4.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Sudbury_Department%2C_Cochituate_Aqueduct%2C_Cedar_Street_Bridge%2C_near_Walnut_Street%3B_with_tablet%2C_Wellesley%2C_Mass.%2C_Apr._28%2C_1910_-_DPLA_-_2feea8e9d7696e3fb0ec420d680655d4.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Cochituate Aqueduct at Cedar Street in 1910.",
+  "author": "Oliver Tryon",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Sudbury_Department%2C_Cochituate_Aqueduct%2C_Cedar_Street_Bridge%2C_near_Walnut_Street%3B_with_tablet%2C_Wellesley%2C_Mass.%2C_Apr._28%2C_1910_-_DPLA_-_2feea8e9d7696e3fb0ec420d680655d4.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Oliver Tryon, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0424",
+  "local": {
+   "large": "/images/large/wel_0424.webp",
+   "small": "/images/small/wel_0424.webp",
+   "width": 1280,
+   "height": 944,
+   "large_kb": 230,
+   "small_kb": 54,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr_-_%E2%80%A6trialsanderrors_-_Wellesley_College%2C_Massachusetts%2C_ca._1901.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr_-_%E2%80%A6trialsanderrors_-_Wellesley_College%2C_Massachusetts%2C_ca._1901.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "College Hall at Wellesley College, around 1901.",
+  "author": "Detroit Photographic Company",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Flickr_-_%E2%80%A6trialsanderrors_-_Wellesley_College%2C_Massachusetts%2C_ca._1901.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Detroit Photographic Company, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0425",
+  "local": {
+   "large": "/images/large/wel_0425.webp",
+   "small": "/images/small/wel_0425.webp",
+   "width": 1280,
+   "height": 857,
+   "large_kb": 103,
+   "small_kb": 26,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Colleges_and_Universities_-Wellesley_College_-_Wellesley_College_Girls_Prepare_for_War_Emergencies._1100_students_mobilized_on_the_campus_for_weekly_drills_and_put_in_an_hour_of_marching%2C_as_the_first_step_in_tra%28...%29_-_NARA_-_26430148.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Colleges_and_Universities_-Wellesley_College_-_Wellesley_College_Girls_Prepare_for_War_Emergencies._1100_students_mobilized_on_the_campus_for_weekly_drills_and_put_in_an_hour_of_marching%2C_as_the_first_step_in_tra%28...%29_-_NARA_-_26430148.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Wellesley College students at a weekly drill in 1917.",
+  "author": "Western Newspaper Union",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Colleges_and_Universities_-Wellesley_College_-_Wellesley_College_Girls_Prepare_for_War_Emergencies._1100_students_mobilized_on_the_campus_for_weekly_drills_and_put_in_an_hour_of_marching%2C_as_the_first_step_in_tra%28...%29_-_NARA_-_26430148.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Western Newspaper Union, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0449",
+  "local": {
+   "large": "/images/large/wel_0449.webp",
+   "small": "/images/small/wel_0449.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 222,
+   "small_kb": 48,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Setting_up_for_Quidditch%2C_Wellesley_College%2C_Wellesley_MA.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Setting_up_for_Quidditch%2C_Wellesley_College%2C_Wellesley_MA.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Setting up for quidditch at Wellesley College in 2014.",
+  "author": "John Phelan",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Setting_up_for_Quidditch%2C_Wellesley_College%2C_Wellesley_MA.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "John Phelan, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0450",
+  "local": {
+   "large": "/images/large/wel_0450.webp",
+   "small": "/images/small/wel_0450.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 388,
+   "small_kb": 89,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/College_Hall_pillars_-_Wellesley_College_-_DSC09646.JPG?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/College_Hall_pillars_-_Wellesley_College_-_DSC09646.JPG?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Pillars of College Hall in 2011.",
+  "author": "Daderot",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:College_Hall_pillars_-_Wellesley_College_-_DSC09646.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Daderot, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0474",
+  "local": {
+   "large": "/images/large/wel_0474.webp",
+   "small": "/images/small/wel_0474.webp",
+   "width": 1280,
+   "height": 570,
+   "large_kb": 143,
+   "small_kb": 32,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_College_Senior_Rowing_Crew%2C_1915.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_College_Senior_Rowing_Crew%2C_1915.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The senior rowing crew of Wellesley College in 1915.",
+  "author": "Underwood & Underwood",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wellesley_College_Senior_Rowing_Crew%2C_1915.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Underwood & Underwood, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0475",
+  "local": {
+   "large": "/images/large/wel_0475.webp",
+   "small": "/images/small/wel_0475.webp",
+   "width": 752,
+   "height": 1280,
+   "large_kb": 73,
+   "small_kb": 27,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Alice_Freeman_Palmer_Memorial_by_Daniel_Chester_French%2C_published_in_International_Studio_in_1897.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Alice_Freeman_Palmer_Memorial_by_Daniel_Chester_French%2C_published_in_International_Studio_in_1897.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The memorial to Alice Freeman Palmer in Houghton Chapel.",
+  "author": "Daniel Chester French",
+  "license": "No known copyright restrictions",
+  "license_url": "https://www.flickr.com/commons/usage/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Alice_Freeman_Palmer_Memorial_by_Daniel_Chester_French%2C_published_in_International_Studio_in_1897.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Daniel Chester French, No known copyright restrictions, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0499",
+  "local": {
+   "large": "/images/large/wel_0499.webp",
+   "small": "/images/small/wel_0499.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 51,
+   "small_kb": 11,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley%2C_Vassar%2C_and_Bryn_Mawr_Glaciers%2C_College_Fjord%2C_Alaska_01.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley%2C_Vassar%2C_and_Bryn_Mawr_Glaciers%2C_College_Fjord%2C_Alaska_01.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Wellesley Glacier, Vassar Glacier, and Bryn Mawr Glacier in College Fjord, Alaska.",
+  "author": "Ken Lund",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wellesley%2C_Vassar%2C_and_Bryn_Mawr_Glaciers%2C_College_Fjord%2C_Alaska_01.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Ken Lund, CC BY-SA 2.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0500",
+  "local": {
+   "large": "/images/large/wel_0500.webp",
+   "small": "/images/small/wel_0500.webp",
+   "width": 960,
+   "height": 1280,
+   "large_kb": 45,
+   "small_kb": 12,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Athena_-_Wellesley_College_-_DSC09633.JPG?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Athena_-_Wellesley_College_-_DSC09633.JPG?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Athena at the Margaret Clapp Library, Wellesley College.",
+  "author": "Daderot",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Athena_-_Wellesley_College_-_DSC09633.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Daderot, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0524",
+  "local": {
+   "large": "/images/large/wel_0524.webp",
+   "small": "/images/small/wel_0524.webp",
+   "width": 800,
+   "height": 649,
+   "large_kb": 44,
+   "small_kb": 28,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wallace_W._Atwood%2C_geographer_from_Clark_University_finish_huge_relief_map_at_Babson_Institute.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wallace_W._Atwood%2C_geographer_from_Clark_University_finish_huge_relief_map_at_Babson_Institute.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Dr. Wallace W. Atwood finishes the Great Relief Map at the Babson Institute on January 25, 1941.",
+  "author": "Unknown photographer",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wallace_W._Atwood%2C_geographer_from_Clark_University_finish_huge_relief_map_at_Babson_Institute.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Unknown photographer, CC BY 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0525",
+  "local": {
+   "large": "/images/large/wel_0525.webp",
+   "small": "/images/small/wel_0525.webp",
+   "width": 1280,
+   "height": 853,
+   "large_kb": 279,
+   "small_kb": 61,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Roger_Babson_statue_and_globe_at_Kerry_Murphy_Healey_Park.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Roger_Babson_statue_and_globe_at_Kerry_Murphy_Healey_Park.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Statue of Roger Babson and the globe in Kerry Murphy Healey Park, Babson College, 2025.",
+  "author": "Kenneth C. Zirkel",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Roger_Babson_statue_and_globe_at_Kerry_Murphy_Healey_Park.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Kenneth C. Zirkel, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0549",
+  "local": {
+   "large": "/images/large/wel_0549.webp",
+   "small": "/images/small/wel_0549.webp",
+   "width": 980,
+   "height": 1280,
+   "large_kb": 357,
+   "small_kb": 82,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/New_boston_babson_monument.JPG?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/New_boston_babson_monument.JPG?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The monument to Roger Babson and gravity research in New Boston, New Hampshire.",
+  "author": "DavidWBrooks",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:New_boston_babson_monument.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "DavidWBrooks, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0550",
+  "local": {
+   "large": "/images/large/wel_0550.webp",
+   "small": "/images/small/wel_0550.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 437,
+   "small_kb": 95,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Be_On_Time%2C_Dogtown_MA.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Be_On_Time%2C_Dogtown_MA.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The “Be on Time” boulder in Dogtown, near Gloucester, Massachusetts.",
+  "author": "John Phelan",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Be_On_Time%2C_Dogtown_MA.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "John Phelan, CC BY 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0574",
+  "local": {
+   "large": "/images/large/wel_0574.webp",
+   "small": "/images/small/wel_0574.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 203,
+   "small_kb": 47,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Beveridge_Hall_-_Dana_Hall_School_-_Wellesley%2C_MA_-_DSC03050.JPG?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Beveridge_Hall_-_Dana_Hall_School_-_Wellesley%2C_MA_-_DSC03050.JPG?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Beveridge Hall at the Dana Hall School, Wellesley, 2012.",
+  "author": "Daderot",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Beveridge_Hall_-_Dana_Hall_School_-_Wellesley%2C_MA_-_DSC03050.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Daderot, CC0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0575",
+  "local": {
+   "large": "/images/large/wel_0575.webp",
+   "small": "/images/small/wel_0575.webp",
+   "width": 235,
+   "height": 300,
+   "large_kb": 8,
+   "small_kb": 8,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Altina_Schinasi_1924.png?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Altina_Schinasi_1924.png?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Altina Schinasi in 1924.",
+  "author": "Unknown photographer",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Altina_Schinasi_1924.png",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Unknown photographer, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0599",
+  "local": {
+   "large": "/images/large/wel_0599.webp",
+   "small": "/images/small/wel_0599.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 90,
+   "small_kb": 25,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Massachusetts_Bay_Community_College_-_Entryway_detail_-_DSC03085.JPG?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Massachusetts_Bay_Community_College_-_Entryway_detail_-_DSC03085.JPG?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Stone arch above an entrance at Massachusetts Bay Community College, Wellesley, 2012.",
+  "author": "Daderot",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Massachusetts_Bay_Community_College_-_Entryway_detail_-_DSC03085.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Daderot, CC0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0600",
+  "local": {
+   "large": "/images/large/wel_0600.webp",
+   "small": "/images/small/wel_0600.webp",
+   "width": 733,
+   "height": 1024,
+   "large_kb": 71,
+   "small_kb": 21,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Roger_Ward_Babson_in_1918.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Roger_Ward_Babson_in_1918.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Roger Babson in 1918.",
+  "author": "Bain News Service",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Roger_Ward_Babson_in_1918.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Bain News Service, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0624",
+  "local": {
+   "large": "/images/large/wel_0624.webp",
+   "small": "/images/small/wel_0624.webp",
+   "width": 1280,
+   "height": 879,
+   "large_kb": 54,
+   "small_kb": 12,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Billy_Squier_1982_press_photo.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Billy_Squier_1982_press_photo.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Billy Squier in a 1982 press photo",
+  "author": "Premier Talent Agency",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Billy_Squier_1982_press_photo.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Premier Talent Agency, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0625",
+  "local": {
+   "large": "/images/large/wel_0625.webp",
+   "small": "/images/small/wel_0625.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 158,
+   "small_kb": 33,
+   "cropped": false,
+   "first_view": "center"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Ether_Day%2C_or_The_First_Operation_with_Ether_by_Robert_C._Hinckley.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Ether_Day%2C_or_The_First_Operation_with_Ether_by_Robert_C._Hinckley.jpg?width=500",
+   "max_width": null,
+   "first_view": "center"
+  },
+  "caption": "'Ether Day' by Robert C. Hinckley. It shows Dr. William Morton at Massachusetts General Hospital in 1846.",
+  "author": "Robert C. Hinckley",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ether_Day%2C_or_The_First_Operation_with_Ether_by_Robert_C._Hinckley.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Robert C. Hinckley, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0649",
+  "local": {
+   "large": "/images/large/wel_0649.webp",
+   "small": "/images/small/wel_0649.webp",
+   "width": 426,
+   "height": 519,
+   "large_kb": 14,
+   "small_kb": 14,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Jane_Curtin_1989_%28cropped%29.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Jane_Curtin_1989_%28cropped%29.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Jane Curtin at the Emmy Awards in 1989",
+  "author": "Alan Light",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jane_Curtin_1989_%28cropped%29.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Alan Light, CC BY 2.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0650",
+  "local": {
+   "large": "/images/large/wel_0650.webp",
+   "small": "/images/small/wel_0650.webp",
+   "width": 956,
+   "height": 1280,
+   "large_kb": 56,
+   "small_kb": 20,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Sylvia_Plath_-_The_Boston_Globe_%281953%29_%28cropped%29.png?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Sylvia_Plath_-_The_Boston_Globe_%281953%29_%28cropped%29.png?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Sylvia Plath in a 1953 newspaper photo",
+  "author": "Associated Press",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Sylvia_Plath_-_The_Boston_Globe_%281953%29_%28cropped%29.png",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Associated Press, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0674",
+  "local": {
+   "large": "/images/large/wel_0674.webp",
+   "small": "/images/small/wel_0674.webp",
+   "width": 1280,
+   "height": 1180,
+   "large_kb": 119,
+   "small_kb": 39,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Nate_Freiman_on_August_23%2C_2013.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Nate_Freiman_on_August_23%2C_2013.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Nate Freiman with the Oakland A's on August 23, 2013",
+  "author": "Keith Allison",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Nate_Freiman_on_August_23%2C_2013.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Keith Allison, CC BY-SA 2.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0675",
+  "local": {
+   "large": "/images/large/wel_0675.webp",
+   "small": "/images/small/wel_0675.webp",
+   "width": 859,
+   "height": 1280,
+   "large_kb": 56,
+   "small_kb": 12,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Illustration_from_Moths_and_Butterflies_of_the_United_States_by_Sherman_F._Denton_from_rawpixel%27s_own_original_plates_00007.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Illustration_from_Moths_and_Butterflies_of_the_United_States_by_Sherman_F._Denton_from_rawpixel%27s_own_original_plates_00007.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "A Polyphemus moth from 'Moths and Butterflies of the United States' (1900)",
+  "author": "Sherman F. Denton; scan by Rawpixel",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Illustration_from_Moths_and_Butterflies_of_the_United_States_by_Sherman_F._Denton_from_rawpixel%27s_own_original_plates_00007.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Sherman F. Denton; scan by Rawpixel, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0699",
+  "local": {
+   "large": "/images/large/wel_0699.webp",
+   "small": "/images/small/wel_0699.webp",
+   "width": 606,
+   "height": 802,
+   "large_kb": 16,
+   "small_kb": 11,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosemary_Harris_1962_%28cropped%29.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosemary_Harris_1962_%28cropped%29.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Rosemary Harris in July 1962",
+  "author": "Tony in Devon",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Rosemary_Harris_1962_%28cropped%29.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Tony in Devon, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0700",
+  "local": {
+   "large": "/images/large/wel_0700.webp",
+   "small": "/images/small/wel_0700.webp",
+   "width": 758,
+   "height": 1280,
+   "large_kb": 123,
+   "small_kb": 37,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Katharine_Lee_Bates.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Katharine_Lee_Bates.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "A statue of Katharine Lee Bates outside the public library in Falmouth, Massachusetts",
+  "author": "Midnightdreary",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Statue_of_Katharine_Lee_Bates.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Midnightdreary, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0724",
+  "local": {
+   "large": "/images/large/wel_0724.webp",
+   "small": "/images/small/wel_0724.webp",
+   "width": 1280,
+   "height": 835,
+   "large_kb": 253,
+   "small_kb": 49,
+   "cropped": false,
+   "first_view": "center"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_Square_with_streetcars_-_1905_postcard.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_Square_with_streetcars_-_1905_postcard.jpg?width=500",
+   "max_width": null,
+   "first_view": "center"
+  },
+  "caption": "Wellesley Square in 1905, with two trolleys of the Natick and Cochituate Street Railway",
+  "author": "Unknown photographer",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wellesley_Square_with_streetcars_-_1905_postcard.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Unknown photographer, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0725",
+  "local": {
+   "large": "/images/large/wel_0725.webp",
+   "small": "/images/small/wel_0725.webp",
+   "width": 1000,
+   "height": 630,
+   "large_kb": 39,
+   "small_kb": 18,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_station_1905_postcard.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_station_1905_postcard.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Wellesley Square train station on a 1905 postcard",
+  "author": "Unknown artist",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wellesley_station_1905_postcard.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Unknown artist, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0749",
+  "local": {
+   "large": "/images/large/wel_0749.webp",
+   "small": "/images/small/wel_0749.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 370,
+   "small_kb": 83,
+   "cropped": false,
+   "first_view": "center"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Light_pole_from_former_Wellesley_station%2C_April_2016.JPG?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Light_pole_from_former_Wellesley_station%2C_April_2016.JPG?width=500",
+   "max_width": null,
+   "first_view": "center"
+  },
+  "caption": "A lamp post from the old Wellesley Square station, photographed in 2016",
+  "author": "Pi.1415926535",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Light_pole_from_former_Wellesley_station%2C_April_2016.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Pi.1415926535, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0750",
+  "local": {
+   "large": "/images/large/wel_0750.webp",
+   "small": "/images/small/wel_0750.webp",
+   "width": 599,
+   "height": 373,
+   "large_kb": 21,
+   "small_kb": 20,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_Farms_station_with_pond%2C_1904.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_Farms_station_with_pond%2C_1904.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Wellesley Farms station in 1904",
+  "author": "Charles Mulford Robinson",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wellesley_Farms_station_with_pond%2C_1904.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Charles Mulford Robinson, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0774",
+  "local": {
+   "large": "/images/large/wel_0774.webp",
+   "small": "/images/small/wel_0774.webp",
+   "width": 1085,
+   "height": 800,
+   "large_kb": 194,
+   "small_kb": 72,
+   "cropped": false,
+   "first_view": "center"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_Hills_station_1907_postcard.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_Hills_station_1907_postcard.jpg?width=500",
+   "max_width": null,
+   "first_view": "center"
+  },
+  "caption": "Wellesley Hills station on a 1907 postcard",
+  "author": "Unknown photographer",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wellesley_Hills_station_1907_postcard.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Unknown photographer, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0775",
+  "local": {
+   "large": "/images/large/wel_0775.webp",
+   "small": "/images/small/wel_0775.webp",
+   "width": 1280,
+   "height": 805,
+   "large_kb": 72,
+   "small_kb": 27,
+   "cropped": false,
+   "first_view": "center"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/1908_map_of_the_Boston_and_Worcester_Street_Railway.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/1908_map_of_the_Boston_and_Worcester_Street_Railway.jpg?width=500",
+   "max_width": null,
+   "first_view": "center"
+  },
+  "caption": "A 1908 map of the Boston and Worcester Street Railway",
+  "author": "Unknown artist",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:1908_map_of_the_Boston_and_Worcester_Street_Railway.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Unknown artist, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0799",
+  "local": {
+   "large": "/images/large/wel_0799.webp",
+   "small": "/images/small/wel_0799.webp",
+   "width": 1280,
+   "height": 853,
+   "large_kb": 180,
+   "small_kb": 37,
+   "cropped": false,
+   "first_view": "center"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_Square_Mini-High_Platforms_Jan_2025_1.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_Square_Mini-High_Platforms_Jan_2025_1.jpg?width=500",
+   "max_width": null,
+   "first_view": "center"
+  },
+  "caption": "The new platforms at Wellesley Square station in January 2025",
+  "author": "4300streetcar",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wellesley_Square_Mini-High_Platforms_Jan_2025_1.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "4300streetcar, CC BY 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0800",
+  "local": {
+   "large": "/images/large/wel_0800.webp",
+   "small": "/images/small/wel_0800.webp",
+   "width": 1178,
+   "height": 639,
+   "large_kb": 118,
+   "small_kb": 29,
+   "cropped": false,
+   "first_view": "center"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Boston_and_Worcester_Street_Railway_freight_motor%2C_1921.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Boston_and_Worcester_Street_Railway_freight_motor%2C_1921.jpg?width=500",
+   "max_width": null,
+   "first_view": "center"
+  },
+  "caption": "A freight car of the Boston and Worcester Street Railway in 1921",
+  "author": "Unknown photographer",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Boston_and_Worcester_Street_Railway_freight_motor%2C_1921.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Unknown photographer, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0824",
+  "local": {
+   "large": "/images/large/wel_0824.webp",
+   "small": "/images/small/wel_0824.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 188,
+   "small_kb": 43,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Ready%2C_Set..._Wellesley_Heavy_Lift%2C_Cedar_St._over_Route_9%2C_Wellesley%2C_June_30%2C_2011_%285889856182%29.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Ready%2C_Set..._Wellesley_Heavy_Lift%2C_Cedar_St._over_Route_9%2C_Wellesley%2C_June_30%2C_2011_%285889856182%29.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The new Cedar Street bridge before the move, June 30, 2011",
+  "author": "Massachusetts Department of Transportation (MassDOT)",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ready%2C_Set..._Wellesley_Heavy_Lift%2C_Cedar_St._over_Route_9%2C_Wellesley%2C_June_30%2C_2011_%285889856182%29.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Massachusetts Department of Transportation (MassDOT), Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0825",
+  "local": {
+   "large": "/images/large/wel_0825.webp",
+   "small": "/images/small/wel_0825.webp",
+   "width": 510,
+   "height": 758,
+   "large_kb": 24,
+   "small_kb": 18,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Boston_Marathon%2C_Wellesley%2C_MA_%288657138467%29.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Boston_Marathon%2C_Wellesley%2C_MA_%288657138467%29.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Boston Marathon in Wellesley, April 1986",
+  "author": "Peter H. Dreyer, City of Boston Archives",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Boston_Marathon%2C_Wellesley%2C_MA_%288657138467%29.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Peter H. Dreyer, City of Boston Archives, CC BY 2.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0849",
+  "local": {
+   "large": "/images/large/wel_0849.webp",
+   "small": "/images/small/wel_0849.webp",
+   "width": 1280,
+   "height": 853,
+   "large_kb": 311,
+   "small_kb": 71,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_High_School.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_High_School.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Wellesley High School from the air, September 2026",
+  "author": "Trevorwelsh",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wellesley_High_School.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Trevorwelsh, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0850",
+  "local": {
+   "large": "/images/large/wel_0850.webp",
+   "small": "/images/small/wel_0850.webp",
+   "width": 604,
+   "height": 453,
+   "large_kb": 39,
+   "small_kb": 37,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_High_School_Football.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_High_School_Football.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Wellesley High School plays Needham on Thanksgiving Day, 2005",
+  "author": "Ychennay",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wellesley_High_School_Football.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Ychennay, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0874",
+  "local": {
+   "large": "/images/large/wel_0874.webp",
+   "small": "/images/small/wel_0874.webp",
+   "width": 1280,
+   "height": 634,
+   "large_kb": 136,
+   "small_kb": 39,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Motorcylce_Brigade_%2826621085602%29.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Motorcylce_Brigade_%2826621085602%29.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Police motorcycles in Wellesley on the day of the Boston Marathon, April 18, 2016",
+  "author": "Todd Van Hoosear",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Motorcylce_Brigade_%2826621085602%29.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Todd Van Hoosear, CC BY-SA 2.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0875",
+  "local": {
+   "large": "/images/large/wel_0875.webp",
+   "small": "/images/small/wel_0875.webp",
+   "width": 293,
+   "height": 474,
+   "large_kb": 4,
+   "small_kb": 4,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Graves-Samuel_Monroe_abt_1915.png?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Graves-Samuel_Monroe_abt_1915.png?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "S. Monroe Graves, superintendent of the Wellesley schools, about 1915",
+  "author": "Prosbus",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Graves-Samuel_Monroe_abt_1915.png",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Prosbus, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0899",
+  "local": {
+   "large": "/images/large/wel_0899.webp",
+   "small": "/images/small/wel_0899.webp",
+   "width": 790,
+   "height": 410,
+   "large_kb": 77,
+   "small_kb": 42,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Spring_on_the_road_approaching_Wellesley_%28Boston_Daily_Globe%2C_April_20%2C_1904%29.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Spring_on_the_road_approaching_Wellesley_%28Boston_Daily_Globe%2C_April_20%2C_1904%29.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Michael Spring near Wellesley in the 1904 Boston Marathon",
+  "author": "Boston Daily Globe, April 20, 1904",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Spring_on_the_road_approaching_Wellesley_%28Boston_Daily_Globe%2C_April_20%2C_1904%29.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Boston Daily Globe, April 20, 1904, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0900",
+  "local": {
+   "large": "/images/large/wel_0900.webp",
+   "small": "/images/small/wel_0900.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 354,
+   "small_kb": 79,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Former_crossing_at_Wellesley_Farms_station%2C_April_2016.JPG?width=640",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Former_crossing_at_Wellesley_Farms_station%2C_April_2016.JPG?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The former crossing at Wellesley Farms station, April 2016",
+  "author": "Pi.1415926535",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Former_crossing_at_Wellesley_Farms_station%2C_April_2016.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Pi.1415926535, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0901",
+  "local": {
+   "large": "/images/large/wel_0901.webp",
+   "small": "/images/small/wel_0901.webp",
+   "width": 1280,
+   "height": 719,
+   "large_kb": 239,
+   "small_kb": 53,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Elm_Park_and_Sprague_Memorial_Tower.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Elm_Park_and_Sprague_Memorial_Tower.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Sprague Memorial Tower and its park, seen from the air in 2015",
+  "author": "Parkerjh",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Elm_Park_and_Sprague_Memorial_Tower.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Parkerjh, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0902",
+  "local": {
+   "large": "/images/large/wel_0902.webp",
+   "small": "/images/small/wel_0902.webp",
+   "width": 1280,
+   "height": 849,
+   "large_kb": 218,
+   "small_kb": 60,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_Town_Hall_facade.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_Town_Hall_facade.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The front of Wellesley Town Hall",
+  "author": "Bestbudbrian",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wellesley_Town_Hall_facade.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Bestbudbrian, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0903",
+  "local": {
+   "large": "/images/large/wel_0903.webp",
+   "small": "/images/small/wel_0903.webp",
+   "width": 680,
+   "height": 1024,
+   "large_kb": 46,
+   "small_kb": 20,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/WellesleyMA_CongChurch.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/WellesleyMA_CongChurch.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Wellesley Village Church",
+  "author": "Magicpiano",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:WellesleyMA_CongChurch.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Magicpiano, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0904",
+  "local": {
+   "large": "/images/large/wel_0904.webp",
+   "small": "/images/small/wel_0904.webp",
+   "width": 1040,
+   "height": 1280,
+   "large_kb": 383,
+   "small_kb": 81,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Gravity_Research_Foundation_monument_-_Tufts_University_-_IMG_0938.JPG?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Gravity_Research_Foundation_monument_-_Tufts_University_-_IMG_0938.JPG?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The gravity monument at Tufts University in Medford",
+  "author": "Daderot",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Gravity_Research_Foundation_monument_-_Tufts_University_-_IMG_0938.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Daderot, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0905",
+  "local": {
+   "large": "/images/large/wel_0905.webp",
+   "small": "/images/small/wel_0905.webp",
+   "width": 1280,
+   "height": 852,
+   "large_kb": 275,
+   "small_kb": 59,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Entering_Wellesley_westbound_on_MA_Route_16%2C_MA.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Entering_Wellesley_westbound_on_MA_Route_16%2C_MA.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Wellesley town line on Route 16",
+  "author": "John Phelan",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Entering_Wellesley_westbound_on_MA_Route_16%2C_MA.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "John Phelan, CC BY 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0906",
+  "local": {
+   "large": "/images/large/wel_0906.webp",
+   "small": "/images/small/wel_0906.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 204,
+   "small_kb": 51,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Bus_shelter_on_Route_9_at_Cedar_Street%2C_May_2017.JPG?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Bus_shelter_on_Route_9_at_Cedar_Street%2C_May_2017.JPG?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The old bus shelter on Route 9 at Cedar Street, 2017",
+  "author": "Pi.1415926535",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Bus_shelter_on_Route_9_at_Cedar_Street%2C_May_2017.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Pi.1415926535, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0907",
+  "local": {
+   "large": "/images/large/wel_0907.webp",
+   "small": "/images/small/wel_0907.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 219,
+   "small_kb": 53,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/13th_Annual_Wellesley%27s_Wonderful_Weekend_%26_43rd_Annual_Wellesley_Veterans%27_Parade_Rockbottom_Farm_Wayland_E_H_Perkins_Construction_Inc_Six-Horse_Hitch.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/13th_Annual_Wellesley%27s_Wonderful_Weekend_%26_43rd_Annual_Wellesley_Veterans%27_Parade_Rockbottom_Farm_Wayland_E_H_Perkins_Construction_Inc_Six-Horse_Hitch.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Belgian horses in the 2011 Veterans' Parade",
+  "author": "EgorovaSvetlana",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:13th_Annual_Wellesley%27s_Wonderful_Weekend_%26_43rd_Annual_Wellesley_Veterans%27_Parade_Rockbottom_Farm_Wayland_E_H_Perkins_Construction_Inc_Six-Horse_Hitch.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "EgorovaSvetlana, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0908",
+  "local": {
+   "large": "/images/large/wel_0908.webp",
+   "small": "/images/small/wel_0908.webp",
+   "width": 448,
+   "height": 203,
+   "large_kb": 23,
+   "small_kb": 22,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Ware%26VanBrunt_Walter_Hunnewell_House.JPG?width=448",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Ware%26VanBrunt_Walter_Hunnewell_House.JPG?width=448",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Walter Hunnewell House",
+  "author": "37Pond",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ware%26VanBrunt_Walter_Hunnewell_House.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "37Pond, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0909",
+  "local": {
+   "large": "/images/large/wel_0909.webp",
+   "small": "/images/small/wel_0909.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 334,
+   "small_kb": 71,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Farm_Station_Pond%2C_April_2016.JPG?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Farm_Station_Pond%2C_April_2016.JPG?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Farm Station Pond, April 2016",
+  "author": "Pi.1415926535",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Farm_Station_Pond%2C_April_2016.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Pi.1415926535, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0910",
+  "local": {
+   "large": "/images/large/wel_0910.webp",
+   "small": "/images/small/wel_0910.webp",
+   "width": 1280,
+   "height": 853,
+   "large_kb": 361,
+   "small_kb": 81,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Amtrak_Lake_Shore_Limited_passing_through_Wellesley_June_2026_1.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Amtrak_Lake_Shore_Limited_passing_through_Wellesley_June_2026_1.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Lake Shore Limited in Wellesley, June 2026",
+  "author": "4300streetcar",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Amtrak_Lake_Shore_Limited_passing_through_Wellesley_June_2026_1.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "4300streetcar, CC BY 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0911",
+  "local": {
+   "large": "/images/large/wel_0911.webp",
+   "small": "/images/small/wel_0911.webp",
+   "width": 1280,
+   "height": 810,
+   "large_kb": 369,
+   "small_kb": 57,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Elm_Bank%2C_Wellesley%2C_Mass_%2871321%29.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Elm_Bank%2C_Wellesley%2C_Mass_%2871321%29.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The gardens at Elm Bank on an old postcard",
+  "author": "Tichnor Bros",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Elm_Bank%2C_Wellesley%2C_Mass_%2871321%29.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Tichnor Bros, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0912",
+  "local": {
+   "large": "/images/large/wel_0912.webp",
+   "small": "/images/small/wel_0912.webp",
+   "width": 533,
+   "height": 1280,
+   "large_kb": 32,
+   "small_kb": 10,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Hestia_-_Wellesley_College_-_DSC09634.JPG?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Hestia_-_Wellesley_College_-_DSC09634.JPG?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The statue of Hestia at the Margaret Clapp Library",
+  "author": "Daderot",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Hestia_-_Wellesley_College_-_DSC09634.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Daderot, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0913",
+  "local": {
+   "large": "/images/large/wel_0913.webp",
+   "small": "/images/small/wel_0913.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 341,
+   "small_kb": 72,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Shakespeare_House_-_Wellesley_College_-_DSC09671.JPG?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Shakespeare_House_-_Wellesley_College_-_DSC09671.JPG?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Shakespeare House at Wellesley College",
+  "author": "Daderot",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Shakespeare_House_-_Wellesley_College_-_DSC09671.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Daderot, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0914",
+  "local": {
+   "large": "/images/large/wel_0914.webp",
+   "small": "/images/small/wel_0914.webp",
+   "width": 960,
+   "height": 1280,
+   "large_kb": 156,
+   "small_kb": 28,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_College_Green_Hall_tower.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_College_Green_Hall_tower.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Galen Stone Tower at Wellesley College",
+  "author": "Jared and Corin",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wellesley_College_Green_Hall_tower.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Jared and Corin, CC BY-SA 2.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0915",
+  "local": {
+   "large": "/images/large/wel_0915.webp",
+   "small": "/images/small/wel_0915.webp",
+   "width": 1280,
+   "height": 848,
+   "large_kb": 118,
+   "small_kb": 23,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Davis_Museum_at_Wellesley_College.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Davis_Museum_at_Wellesley_College.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Davis Museum at Wellesley College",
+  "author": "Davis Museum staff",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Davis_Museum_at_Wellesley_College.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Davis Museum staff, CC0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0916",
+  "local": {
+   "large": "/images/large/wel_0916.webp",
+   "small": "/images/small/wel_0916.webp",
+   "width": 500,
+   "height": 668,
+   "large_kb": 31,
+   "small_kb": 25,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/1943_Wellesley_College_speech_poster.jpg?width=500",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/1943_Wellesley_College_speech_poster.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The program for a speech at Wellesley College, March 7, 1943",
+  "author": "Wellesley College",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:1943_Wellesley_College_speech_poster.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Wellesley College, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0917",
+  "local": {
+   "large": "/images/large/wel_0917.webp",
+   "small": "/images/small/wel_0917.webp",
+   "width": 910,
+   "height": 1280,
+   "large_kb": 78,
+   "small_kb": 23,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/JudgeMagazine17Jun1922.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/JudgeMagazine17Jun1922.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The cover of Judge magazine, June 17, 1922",
+  "author": "Judge magazine",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:JudgeMagazine17Jun1922.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Judge magazine, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0918",
+  "local": {
+   "large": "/images/large/wel_0918.webp",
+   "small": "/images/small/wel_0918.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 71,
+   "small_kb": 25,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Punch%27s_Alley.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Punch%27s_Alley.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Punch's Alley at Wellesley College, 2016",
+  "author": "Crcnyc",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Punch%27s_Alley.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Crcnyc, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0919",
+  "local": {
+   "large": "/images/large/wel_0919.webp",
+   "small": "/images/small/wel_0919.webp",
+   "width": 929,
+   "height": 1280,
+   "large_kb": 207,
+   "small_kb": 29,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Fowle_Durant.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Fowle_Durant.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Henry Fowle Durant",
+  "author": "Unknown artist",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Henry_Fowle_Durant.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Unknown artist, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0920",
+  "local": {
+   "large": "/images/large/wel_0920.webp",
+   "small": "/images/small/wel_0920.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 352,
+   "small_kb": 79,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Alumnae_Hall%2C_Wellesley_College%2C_Wellesley_MA.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Alumnae_Hall%2C_Wellesley_College%2C_Wellesley_MA.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Alumnae Hall at Wellesley College",
+  "author": "John Phelan",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Alumnae_Hall%2C_Wellesley_College%2C_Wellesley_MA.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "John Phelan, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0921",
+  "local": {
+   "large": "/images/large/wel_0921.webp",
+   "small": "/images/small/wel_0921.webp",
+   "width": 576,
+   "height": 1280,
+   "large_kb": 64,
+   "small_kb": 26,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Sharon_Cherop_winner_of_2012_Boston_Marathon.jpg?width=645",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Sharon_Cherop_winner_of_2012_Boston_Marathon.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Sharon Cherop at the Scream Tunnel, 2012",
+  "author": "Gr5",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Sharon_Cherop_winner_of_2012_Boston_Marathon.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Gr5, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0922",
+  "local": {
+   "large": "/images/large/wel_0922.webp",
+   "small": "/images/small/wel_0922.webp",
+   "width": 1012,
+   "height": 752,
+   "large_kb": 171,
+   "small_kb": 74,
+   "cropped": true,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Colleges_and_Universities_-Wellesley_College_-_Wellesley_College_Girls_Become_Farmerettes._Practically_every_girl_at_Wellesley_College%2C_Massachusetts.%2C_did_some_sort_of_war_work._The_%22back_to_the_farm%22_movement_a%28...%29_-_NARA_-_26430160.jpg?width=250",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Colleges_and_Universities_-Wellesley_College_-_Wellesley_College_Girls_Become_Farmerettes._Practically_every_girl_at_Wellesley_College%2C_Massachusetts.%2C_did_some_sort_of_war_work._The_%22back_to_the_farm%22_movement_a%28...%29_-_NARA_-_26430160.jpg?width=250",
+   "max_width": 250,
+   "first_view": "center"
+  },
+  "caption": "Students at farm work, May 4, 1918",
+  "author": "International Film Service, National Archives",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Colleges_and_Universities_-Wellesley_College_-_Wellesley_College_Girls_Become_Farmerettes._Practically_every_girl_at_Wellesley_College%2C_Massachusetts.%2C_did_some_sort_of_war_work._The_%22back_to_the_farm%22_movement_a%28...%29_-_NARA_-_26430160.jpg",
+  "local_changes": "Cropped to the photograph, resized, and converted to WebP",
+  "credit_line": "International Film Service, National Archives, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0923",
+  "local": {
+   "large": "/images/large/wel_0923.webp",
+   "small": "/images/small/wel_0923.webp",
+   "width": 636,
+   "height": 800,
+   "large_kb": 55,
+   "small_kb": 34,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Babson_Globe_1957.jpg?width=636",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Babson_Globe_1957.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Babson globe on November 19, 1957",
+  "author": "Babson College",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Babson_Globe_1957.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Babson College, CC BY 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0924",
+  "local": {
+   "large": "/images/large/wel_0924.webp",
+   "small": "/images/small/wel_0924.webp",
+   "width": 1280,
+   "height": 913,
+   "large_kb": 108,
+   "small_kb": 40,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Sithole_in_Wellesley.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Sithole_in_Wellesley.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Ndabaningi Sithole with the Stark family in Wellesley Hills, 1955",
+  "author": "Dean Newman",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Sithole_in_Wellesley.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Dean Newman, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0925",
+  "local": {
+   "large": "/images/large/wel_0925.webp",
+   "small": "/images/small/wel_0925.webp",
+   "width": 720,
+   "height": 258,
+   "large_kb": 29,
+   "small_kb": 22,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Tower_Court.jpg?width=720",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Tower_Court.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Tower Court at Wellesley College, 2011",
+  "author": "Ceeba",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Tower_Court.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Ceeba, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0926",
+  "local": {
+   "large": "/images/large/wel_0926.webp",
+   "small": "/images/small/wel_0926.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 528,
+   "small_kb": 111,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Northern_abutment_of_Newton_Lower_Falls_Branch_bridge_%281%29%2C_December_2025.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Northern_abutment_of_Newton_Lower_Falls_Branch_bridge_%281%29%2C_December_2025.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The old bridge support near Riverside, December 2025",
+  "author": "Pi.1415926535",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Northern_abutment_of_Newton_Lower_Falls_Branch_bridge_%281%29%2C_December_2025.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Pi.1415926535, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0927",
+  "local": {
+   "large": "/images/large/wel_0927.webp",
+   "small": "/images/small/wel_0927.webp",
+   "width": 1186,
+   "height": 1280,
+   "large_kb": 181,
+   "small_kb": 65,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Eaton-Moulton_Mill_Wellesley_MA_01.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Eaton-Moulton_Mill_Wellesley_MA_01.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Eaton-Moulton Mill, 37 Walnut Street",
+  "author": "Jameslwoodward",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Eaton-Moulton_Mill_Wellesley_MA_01.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Jameslwoodward, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0928",
+  "local": {
+   "large": "/images/large/wel_0928.webp",
+   "small": "/images/small/wel_0928.webp",
+   "width": 853,
+   "height": 1280,
+   "large_kb": 252,
+   "small_kb": 58,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_High_School_0908.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_High_School_0908.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The old Wellesley High School on Rice Street",
+  "author": "Folks at 137",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wellesley_High_School_0908.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Folks at 137, CC BY 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0929",
+  "local": {
+   "large": "/images/large/wel_0929.webp",
+   "small": "/images/small/wel_0929.webp",
+   "width": 1024,
+   "height": 680,
+   "large_kb": 169,
+   "small_kb": 72,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/CharlesRiver_Route9Bridge.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/CharlesRiver_Route9Bridge.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Route 9 bridge over the Charles River",
+  "author": "Magicpiano",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:CharlesRiver_Route9Bridge.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Magicpiano, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0930",
+  "local": {
+   "large": "/images/large/wel_0930.webp",
+   "small": "/images/small/wel_0930.webp",
+   "width": 526,
+   "height": 844,
+   "large_kb": 90,
+   "small_kb": 52,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/13th_Annual_Wellesley%27s_Wonderful_Weekend_%26_43rd_Annual_Wellesley_Veterans%27_Parade_Uncle_Sam_Riding_Penny-Farthing_High_Wheel_High_Wheeler.jpg?width=526",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/13th_Annual_Wellesley%27s_Wonderful_Weekend_%26_43rd_Annual_Wellesley_Veterans%27_Parade_Uncle_Sam_Riding_Penny-Farthing_High_Wheel_High_Wheeler.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Uncle Sam in the 2011 Veterans' Parade",
+  "author": "EgorovaSvetlana",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:13th_Annual_Wellesley%27s_Wonderful_Weekend_%26_43rd_Annual_Wellesley_Veterans%27_Parade_Uncle_Sam_Riding_Penny-Farthing_High_Wheel_High_Wheeler.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "EgorovaSvetlana, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0931",
+  "local": {
+   "large": "/images/large/wel_0931.webp",
+   "small": "/images/small/wel_0931.webp",
+   "width": 1280,
+   "height": 770,
+   "large_kb": 308,
+   "small_kb": 66,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_Hills_station%2C_circa_1884.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_Hills_station%2C_circa_1884.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Wellesley Hills station around 1884",
+  "author": "Unknown photographer",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wellesley_Hills_station%2C_circa_1884.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Unknown photographer, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0932",
+  "local": {
+   "large": "/images/large/wel_0932.webp",
+   "small": "/images/small/wel_0932.webp",
+   "width": 1280,
+   "height": 1159,
+   "large_kb": 362,
+   "small_kb": 104,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_Hills_station_with_changes_to_facade%2C_1962.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_Hills_station_with_changes_to_facade%2C_1962.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Wellesley Hills station in 1962",
+  "author": "Unknown photographer",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wellesley_Hills_station_with_changes_to_facade%2C_1962.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Unknown photographer, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0933",
+  "local": {
+   "large": "/images/large/wel_0933.webp",
+   "small": "/images/small/wel_0933.webp",
+   "width": 1920,
+   "height": 1130,
+   "large_kb": 398,
+   "small_kb": 53,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Newton_Lower_Falls_Branch_terminal_from_1880_bird%27s_eye_view_map.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Newton_Lower_Falls_Branch_terminal_from_1880_bird%27s_eye_view_map.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Lower Falls on a map from 1880",
+  "author": "O. H. Bailey & Co",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Newton_Lower_Falls_Branch_terminal_from_1880_bird%27s_eye_view_map.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "O. H. Bailey & Co, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0934",
+  "local": {
+   "large": "/images/large/wel_0934.webp",
+   "small": "/images/small/wel_0934.webp",
+   "width": 1280,
+   "height": 924,
+   "large_kb": 62,
+   "small_kb": 21,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Historic_American_Buildings_Survey_Cervin_Robinson%2C_Photographer_June_1959_WAITING_ROOM_LOOKING_TOWARD_NORTH_AND_EAST_WALLS_-_Boston_and_Albany_Railroad_Station%2C_Wellesley%2C_HABS_MASS%2C11-WEL%2C3-2.tif?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Historic_American_Buildings_Survey_Cervin_Robinson%2C_Photographer_June_1959_WAITING_ROOM_LOOKING_TOWARD_NORTH_AND_EAST_WALLS_-_Boston_and_Albany_Railroad_Station%2C_Wellesley%2C_HABS_MASS%2C11-WEL%2C3-2.tif?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The waiting room of Wellesley station, June 1959",
+  "author": "Cervin Robinson, Historic American Buildings Survey",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Cervin_Robinson%2C_Photographer_June_1959_WAITING_ROOM_LOOKING_TOWARD_NORTH_AND_EAST_WALLS_-_Boston_and_Albany_Railroad_Station%2C_Wellesley%2C_HABS_MASS%2C11-WEL%2C3-2.tif",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Cervin Robinson, Historic American Buildings Survey, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0935",
+  "local": {
+   "large": "/images/large/wel_0935.webp",
+   "small": "/images/small/wel_0935.webp",
+   "width": 1280,
+   "height": 637,
+   "large_kb": 227,
+   "small_kb": 53,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Monument_to_departed_spirits%2C_Ridge_Hill_Farms%2C_Wellesley%2C_Mass.%2C_by_unknown_photographer%2C_c._1850-1920%2C_from_the_Digital_Commonwealth_-_1_commonwealth_9880w427d.jpg?width=800",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Monument_to_departed_spirits%2C_Ridge_Hill_Farms%2C_Wellesley%2C_Mass.%2C_by_unknown_photographer%2C_c._1850-1920%2C_from_the_Digital_Commonwealth_-_1_commonwealth_9880w427d.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Monument to Departed Spirits at Ridge Hill Farms",
+  "author": "Unknown photographer",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Monument_to_departed_spirits%2C_Ridge_Hill_Farms%2C_Wellesley%2C_Mass.%2C_by_unknown_photographer%2C_c._1850-1920%2C_from_the_Digital_Commonwealth_-_1_commonwealth_9880w427d.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Unknown photographer, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0936",
+  "local": {
+   "large": "/images/large/wel_0936.webp",
+   "small": "/images/small/wel_0936.webp",
+   "width": 1280,
+   "height": 815,
+   "large_kb": 195,
+   "small_kb": 48,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/American_estates_and_gardens_%281904%29_%2814781365742%29.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/American_estates_and_gardens_%281904%29_%2814781365742%29.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Italian garden on the Hunnewell estate, from a book of 1904",
+  "author": "Internet Archive Book Images",
+  "license": "No known copyright restrictions",
+  "license_url": "https://www.flickr.com/commons/usage/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:American_estates_and_gardens_%281904%29_%2814781365742%29.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Internet Archive Book Images, No known copyright restrictions, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0937",
+  "local": {
+   "large": "/images/large/wel_0937.webp",
+   "small": "/images/small/wel_0937.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 271,
+   "small_kb": 64,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Pendleton_Hall_-_Wellesley_College_-_DSC09683.JPG?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Pendleton_Hall_-_Wellesley_College_-_DSC09683.JPG?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Pendleton Hall at Wellesley College",
+  "author": "Daderot",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Pendleton_Hall_-_Wellesley_College_-_DSC09683.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Daderot, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0938",
+  "local": {
+   "large": "/images/large/wel_0938.webp",
+   "small": "/images/small/wel_0938.webp",
+   "width": 1280,
+   "height": 898,
+   "large_kb": 105,
+   "small_kb": 24,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Whitin_Observatory_-_Wellesley_College_-_DSC09779.JPG?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Whitin_Observatory_-_Wellesley_College_-_DSC09779.JPG?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Whitin Observatory at Wellesley College",
+  "author": "Daderot",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Whitin_Observatory_-_Wellesley_College_-_DSC09779.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Daderot, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0939",
+  "local": {
+   "large": "/images/large/wel_0939.webp",
+   "small": "/images/small/wel_0939.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 239,
+   "small_kb": 59,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_College_Library%2C_Wellesley_MA.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_College_Library%2C_Wellesley_MA.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Margaret Clapp Library at Wellesley College",
+  "author": "John Phelan",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wellesley_College_Library%2C_Wellesley_MA.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "John Phelan, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0940",
+  "local": {
+   "large": "/images/large/wel_0940.webp",
+   "small": "/images/small/wel_0940.webp",
+   "width": 587,
+   "height": 393,
+   "large_kb": 25,
+   "small_kb": 24,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Whitin_observatory_1935Legenda.png?width=587",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Whitin_observatory_1935Legenda.png?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Whitin Observatory in the 1935 yearbook",
+  "author": "Wellesley College Archives",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Whitin_observatory_1935Legenda.png",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Wellesley College Archives, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0941",
+  "local": {
+   "large": "/images/large/wel_0941.webp",
+   "small": "/images/small/wel_0941.webp",
+   "width": 1280,
+   "height": 720,
+   "large_kb": 67,
+   "small_kb": 20,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Whitin_Observatory_c.2011.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Whitin_Observatory_c.2011.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Whitin Observatory around 2011",
+  "author": "Abi2021",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Whitin_Observatory_c.2011.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Abi2021, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0942",
+  "local": {
+   "large": "/images/large/wel_0942.webp",
+   "small": "/images/small/wel_0942.webp",
+   "width": 779,
+   "height": 1280,
+   "large_kb": 56,
+   "small_kb": 13,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Ada_Howard004.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Ada_Howard004.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Ada Howard in 1866",
+  "author": "Z. P. McMillen",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ada_Howard004.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Z. P. McMillen, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0943",
+  "local": {
+   "large": "/images/large/wel_0943.webp",
+   "small": "/images/small/wel_0943.webp",
+   "width": 805,
+   "height": 1280,
+   "large_kb": 217,
+   "small_kb": 37,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_College_illustrated_in_the_May_scribner%27s_-_DPLA_-_26df9c0171b55f6bda4c263ae7410bae.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_College_illustrated_in_the_May_scribner%27s_-_DPLA_-_26df9c0171b55f6bda4c263ae7410bae.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "A Scribner's Magazine poster of Wellesley College",
+  "author": "C. Allan Gilbert",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wellesley_College_illustrated_in_the_May_scribner%27s_-_DPLA_-_26df9c0171b55f6bda4c263ae7410bae.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "C. Allan Gilbert, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0944",
+  "local": {
+   "large": "/images/large/wel_0944.webp",
+   "small": "/images/small/wel_0944.webp",
+   "width": 836,
+   "height": 641,
+   "large_kb": 48,
+   "small_kb": 32,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Margaret_Clapp_with_Indian_Prime_Minister%2C_his_daughter%2C_and_the_Indian_ambassador_to_the_U.S.A.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Margaret_Clapp_with_Indian_Prime_Minister%2C_his_daughter%2C_and_the_Indian_ambassador_to_the_U.S.A.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Prime Minister Jawaharlal Nehru at Wellesley College, October 1949",
+  "author": "Public.Resource.Org",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Margaret_Clapp_with_Indian_Prime_Minister%2C_his_daughter%2C_and_the_Indian_ambassador_to_the_U.S.A.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Public.Resource.Org, CC BY 2.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0945",
+  "local": {
+   "large": "/images/large/wel_0945.webp",
+   "small": "/images/small/wel_0945.webp",
+   "width": 350,
+   "height": 429,
+   "large_kb": 11,
+   "small_kb": 10,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Cover_sheet_of_Hillary_Rodham%27s_senior_thesis.png?width=350",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Cover_sheet_of_Hillary_Rodham%27s_senior_thesis.png?width=350",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The cover of a senior thesis from 1969",
+  "author": "Hillary Rodham",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Cover_sheet_of_Hillary_Rodham%27s_senior_thesis.png",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Hillary Rodham, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0946",
+  "local": {
+   "large": "/images/large/wel_0946.webp",
+   "small": "/images/small/wel_0946.webp",
+   "width": 800,
+   "height": 600,
+   "large_kb": 118,
+   "small_kb": 76,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Boston_Marathon_2010_in_Wellesley.JPG?width=800",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Boston_Marathon_2010_in_Wellesley.JPG?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Boston Marathon in Wellesley, 2010",
+  "author": "Unknown photographer",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Boston_Marathon_2010_in_Wellesley.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Unknown photographer, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0947",
+  "local": {
+   "large": "/images/large/wel_0947.webp",
+   "small": "/images/small/wel_0947.webp",
+   "width": 1009,
+   "height": 1280,
+   "large_kb": 245,
+   "small_kb": 51,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Rogers_memorial%2C_Babson_College_-_IMG_0440.JPG?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Rogers_memorial%2C_Babson_College_-_IMG_0440.JPG?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The John Rogers memorial at Babson College",
+  "author": "Daderot",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:John_Rogers_memorial%2C_Babson_College_-_IMG_0440.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Daderot, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0948",
+  "local": {
+   "large": "/images/large/wel_0948.webp",
+   "small": "/images/small/wel_0948.webp",
+   "width": 300,
+   "height": 167,
+   "large_kb": 13,
+   "small_kb": 12,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Mary_Brewster_Hazelton%2C_Wellesley_Hills_Congregational_Church_murals%2C_1912.jpg?width=300",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Mary_Brewster_Hazelton%2C_Wellesley_Hills_Congregational_Church_murals%2C_1912.jpg?width=300",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Murals by Mary Brewster Hazelton, 1912",
+  "author": "Mary Brewster Hazelton",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Mary_Brewster_Hazelton%2C_Wellesley_Hills_Congregational_Church_murals%2C_1912.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Mary Brewster Hazelton, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0949",
+  "local": {
+   "large": "/images/large/wel_0949.webp",
+   "small": "/images/small/wel_0949.webp",
+   "width": 960,
+   "height": 1280,
+   "large_kb": 381,
+   "small_kb": 89,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Massachusetts_Bay_Community_College_-_Sept_11_memorial_-_DSC03090.JPG?width=250",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Massachusetts_Bay_Community_College_-_Sept_11_memorial_-_DSC03090.JPG?width=250",
+   "max_width": 250,
+   "first_view": "full"
+  },
+  "caption": "The September 11 memorial at MassBay Community College",
+  "author": "Daderot",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Massachusetts_Bay_Community_College_-_Sept_11_memorial_-_DSC03090.JPG",
+  "local_changes": "Words on the stone blurred, resized, and converted to WebP",
+  "credit_line": "Daderot, CC0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0950",
+  "local": {
+   "large": "/images/large/wel_0950.webp",
+   "small": "/images/small/wel_0950.webp",
+   "width": 330,
+   "height": 455,
+   "large_kb": 9,
+   "small_kb": 9,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Anne_Whitney%2C_Harriet_Martineau%2C_1882%2C_Davis_Museum%2C_Wellesley.tif?width=388",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Anne_Whitney%2C_Harriet_Martineau%2C_1882%2C_Davis_Museum%2C_Wellesley.tif?width=388",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Harriet Martineau by Anne Whitney, 1882",
+  "author": "Anne Whitney",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Anne_Whitney%2C_Harriet_Martineau%2C_1882%2C_Davis_Museum%2C_Wellesley.tif",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Anne Whitney, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0951",
+  "local": {
+   "large": "/images/large/wel_0951.webp",
+   "small": "/images/small/wel_0951.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 494,
+   "small_kb": 103,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Labyrinth_at_the_Unitarian_Universalist_Society%2C_Wellesley_Hills_MA.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Labyrinth_at_the_Unitarian_Universalist_Society%2C_Wellesley_Hills_MA.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The labyrinth at the Unitarian Universalist Society of Wellesley Hills",
+  "author": "John Phelan",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Labyrinth_at_the_Unitarian_Universalist_Society%2C_Wellesley_Hills_MA.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "John Phelan, CC BY 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0952",
+  "local": {
+   "large": "/images/large/wel_0952.webp",
+   "small": "/images/small/wel_0952.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 242,
+   "small_kb": 51,
+   "cropped": false,
+   "first_view": "architectural_detail"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Unitarian_Universalist_Society%2C_Wellesley_Hills_MA.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Unitarian_Universalist_Society%2C_Wellesley_Hills_MA.jpg?width=500",
+   "max_width": null,
+   "first_view": "architectural_detail"
+  },
+  "caption": "The Unitarian Universalist Society of Wellesley Hills",
+  "author": "John Phelan",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Unitarian_Universalist_Society%2C_Wellesley_Hills_MA.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "John Phelan, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0953",
+  "local": {
+   "large": "/images/large/wel_0953.webp",
+   "small": "/images/small/wel_0953.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 202,
+   "small_kb": 52,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_MA_Town_Hall_03.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_MA_Town_Hall_03.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Wellesley Town Hall",
+  "author": "Jameslwoodward",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wellesley_MA_Town_Hall_03.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Jameslwoodward, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0954",
+  "local": {
+   "large": "/images/large/wel_0954.webp",
+   "small": "/images/small/wel_0954.webp",
+   "width": 1024,
+   "height": 680,
+   "large_kb": 177,
+   "small_kb": 71,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/CochituateAqueduct_CharlesRiverSiphonHouseSiteWellesley.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/CochituateAqueduct_CharlesRiverSiphonHouseSiteWellesley.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The west side of the Charles River crossing, Cochituate Aqueduct",
+  "author": "Magicpiano",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:CochituateAqueduct_CharlesRiverSiphonHouseSiteWellesley.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Magicpiano, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0955",
+  "local": {
+   "large": "/images/large/wel_0955.webp",
+   "small": "/images/small/wel_0955.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 155,
+   "small_kb": 39,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/13th_Annual_Wellesley%27s_Wonderful_Weekend_%26_43rd_Annual_Wellesley_Veterans%27_Parade_Ford_Mustang_Convertible.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/13th_Annual_Wellesley%27s_Wonderful_Weekend_%26_43rd_Annual_Wellesley_Veterans%27_Parade_Ford_Mustang_Convertible.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Veterans' Parade in Wellesley Square, May 2011",
+  "author": "EgorovaSvetlana",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:13th_Annual_Wellesley%27s_Wonderful_Weekend_%26_43rd_Annual_Wellesley_Veterans%27_Parade_Ford_Mustang_Convertible.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "EgorovaSvetlana, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0956",
+  "local": {
+   "large": "/images/large/wel_0956.webp",
+   "small": "/images/small/wel_0956.webp",
+   "width": 500,
+   "height": 375,
+   "large_kb": 45,
+   "small_kb": 43,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/13th_Annual_Wellesley%27s_Wonderful_Weekend_%26_43rd_Annual_Wellesley_Veterans%27_Parade_Barnstable_Barn_Burners_4-H_drill_team.jpg?width=500",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/13th_Annual_Wellesley%27s_Wonderful_Weekend_%26_43rd_Annual_Wellesley_Veterans%27_Parade_Barnstable_Barn_Burners_4-H_drill_team.jpg?width=500",
+   "max_width": 500,
+   "first_view": "full"
+  },
+  "caption": "Riders in the 2011 Veterans' Parade",
+  "author": "EgorovaSvetlana",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:13th_Annual_Wellesley%27s_Wonderful_Weekend_%26_43rd_Annual_Wellesley_Veterans%27_Parade_Barnstable_Barn_Burners_4-H_drill_team.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "EgorovaSvetlana, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0957",
+  "local": {
+   "large": "/images/large/wel_0957.webp",
+   "small": "/images/small/wel_0957.webp",
+   "width": 800,
+   "height": 648,
+   "large_kb": 42,
+   "small_kb": 27,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_Senior_High_School%2C_exhibit_by_Mass._WPA_Art_Project%2C_February_26-March_12%2C_1940_-_DPLA_-_54815110d9ad1969afc25b239d7df5bb.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_Senior_High_School%2C_exhibit_by_Mass._WPA_Art_Project%2C_February_26-March_12%2C_1940_-_DPLA_-_54815110d9ad1969afc25b239d7df5bb.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "An art show at Wellesley Senior High School, 1940",
+  "author": "Work Projects Administration",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wellesley_Senior_High_School%2C_exhibit_by_Mass._WPA_Art_Project%2C_February_26-March_12%2C_1940_-_DPLA_-_54815110d9ad1969afc25b239d7df5bb.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Work Projects Administration, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0958",
+  "local": {
+   "large": "/images/large/wel_0958.webp",
+   "small": "/images/small/wel_0958.webp",
+   "width": 595,
+   "height": 800,
+   "large_kb": 55,
+   "small_kb": 32,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Map_of_Ridge_Hill_Farms_%28Baker_Estate%29.jpg?width=400",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Map_of_Ridge_Hill_Farms_%28Baker_Estate%29.jpg?width=400",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "A map of the Ridge Hill Farms estate",
+  "author": "Unknown artist, uploaded by Energy51",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Map_of_Ridge_Hill_Farms_%28Baker_Estate%29.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Unknown artist, uploaded by Energy51, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0959",
+  "local": {
+   "large": "/images/large/wel_0959.webp",
+   "small": "/images/small/wel_0959.webp",
+   "width": 1024,
+   "height": 653,
+   "large_kb": 121,
+   "small_kb": 48,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_station_postcard_ca_1910.JPG?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_station_postcard_ca_1910.JPG?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Wellesley station around 1910",
+  "author": "Unknown photographer",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wellesley_station_postcard_ca_1910.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Unknown photographer, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0960",
+  "local": {
+   "large": "/images/large/wel_0960.webp",
+   "small": "/images/small/wel_0960.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 372,
+   "small_kb": 82,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Elm_Bank%2C_Wellesley%2C_MA_-_Goddesses_and_Mansion.JPG?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Elm_Bank%2C_Wellesley%2C_MA_-_Goddesses_and_Mansion.JPG?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Ceres, Flora, and Pomona at Elm Bank",
+  "author": "Daderot",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Elm_Bank%2C_Wellesley%2C_MA_-_Goddesses_and_Mansion.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Daderot, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0961",
+  "local": {
+   "large": "/images/large/wel_0961.webp",
+   "small": "/images/small/wel_0961.webp",
+   "width": 983,
+   "height": 617,
+   "large_kb": 47,
+   "small_kb": 27,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Newton_Lower_Falls_station_from_Houghton_collection.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Newton_Lower_Falls_station_from_Houghton_collection.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Newton Lower Falls station in the 1890s",
+  "author": "Unknown photographer",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Newton_Lower_Falls_station_from_Houghton_collection.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Unknown photographer, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0962",
+  "local": {
+   "large": "/images/large/wel_0962.webp",
+   "small": "/images/small/wel_0962.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 344,
+   "small_kb": 68,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Jewett_Arts_Center_-_Wellesley_College_-_DSC09680.JPG?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Jewett_Arts_Center_-_Wellesley_College_-_DSC09680.JPG?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Jewett Arts Center at Wellesley College",
+  "author": "Daderot",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jewett_Arts_Center_-_Wellesley_College_-_DSC09680.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Daderot, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0963",
+  "local": {
+   "large": "/images/large/wel_0963.webp",
+   "small": "/images/small/wel_0963.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 331,
+   "small_kb": 79,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Desert_House_-_Wellesley_College_-_DSC09729.JPG?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Desert_House_-_Wellesley_College_-_DSC09729.JPG?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Desert House at Wellesley College, 2011",
+  "author": "Daderot",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Desert_House_-_Wellesley_College_-_DSC09729.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Daderot, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0964",
+  "local": {
+   "large": "/images/large/wel_0964.webp",
+   "small": "/images/small/wel_0964.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 345,
+   "small_kb": 86,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Hydrophyte_House_-_Wellesley_College_-_DSC09757.JPG?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Hydrophyte_House_-_Wellesley_College_-_DSC09757.JPG?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Hydrophyte House at Wellesley College, 2011",
+  "author": "Daderot",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Hydrophyte_House_-_Wellesley_College_-_DSC09757.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Daderot, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0965",
+  "local": {
+   "large": "/images/large/wel_0965.webp",
+   "small": "/images/small/wel_0965.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 252,
+   "small_kb": 55,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Billings_Hall_-_Wellesley_College_-_DSC09611.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Billings_Hall_-_Wellesley_College_-_DSC09611.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Billings Hall at Wellesley College",
+  "author": "Daderot",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Billings_Hall_-_Wellesley_College_-_DSC09611.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Daderot, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0966",
+  "local": {
+   "large": "/images/large/wel_0966.webp",
+   "small": "/images/small/wel_0966.webp",
+   "width": 1280,
+   "height": 678,
+   "large_kb": 111,
+   "small_kb": 23,
+   "cropped": false,
+   "first_view": "center"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/View_of_an_interior_courtyard_and_archways_at_Wellesley_College%2C_by_Lewis%2C_Thomas%2C_d._1901.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/View_of_an_interior_courtyard_and_archways_at_Wellesley_College%2C_by_Lewis%2C_Thomas%2C_d._1901.jpg?width=500",
+   "max_width": null,
+   "first_view": "center"
+  },
+  "caption": "The center of College Hall in the 1800s",
+  "author": "Thomas Lewis",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:View_of_an_interior_courtyard_and_archways_at_Wellesley_College%2C_by_Lewis%2C_Thomas%2C_d._1901.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Thomas Lewis, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0967",
+  "local": {
+   "large": "/images/large/wel_0967.webp",
+   "small": "/images/small/wel_0967.webp",
+   "width": 1280,
+   "height": 871,
+   "large_kb": 45,
+   "small_kb": 17,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Mrs._Bush_and_Raisa_Gorbachev_deliver_Commencement_Addresses_at_Wellesley_College_-_NARA_-_186412.tif?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Mrs._Bush_and_Raisa_Gorbachev_deliver_Commencement_Addresses_at_Wellesley_College_-_NARA_-_186412.tif?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Barbara Bush and Raisa Gorbachev at Wellesley College, June 1, 1990",
+  "author": "National Archives",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Mrs._Bush_and_Raisa_Gorbachev_deliver_Commencement_Addresses_at_Wellesley_College_-_NARA_-_186412.tif",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "National Archives, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0968",
+  "local": {
+   "large": "/images/large/wel_0968.webp",
+   "small": "/images/small/wel_0968.webp",
+   "width": 910,
+   "height": 1280,
+   "large_kb": 91,
+   "small_kb": 22,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Wellesley_Prelude%2C_vol._1%2C_no._1._September_21%2C_1889.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Wellesley_Prelude%2C_vol._1%2C_no._1._September_21%2C_1889.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The first Wellesley Prelude, September 21, 1889",
+  "author": "Students of Wellesley College",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:The_Wellesley_Prelude%2C_vol._1%2C_no._1._September_21%2C_1889.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Students of Wellesley College, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0969",
+  "local": {
+   "large": "/images/large/wel_0969.webp",
+   "small": "/images/small/wel_0969.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 383,
+   "small_kb": 87,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_College_Cervantes_House.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_College_Cervantes_House.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Casa Cervantes at Wellesley College",
+  "author": "Jared and Corin",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wellesley_College_Cervantes_House.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Jared and Corin, CC BY-SA 2.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0970",
+  "local": {
+   "large": "/images/large/wel_0970.webp",
+   "small": "/images/small/wel_0970.webp",
+   "width": 492,
+   "height": 916,
+   "large_kb": 39,
+   "small_kb": 23,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_kiprono_cheruiyot.jpg?width=492",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_kiprono_cheruiyot.jpg?width=492",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Robert Kiprono Cheruiyot in Wellesley, April 19, 2010",
+  "author": "Gr5",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Robert_kiprono_cheruiyot.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Gr5, CC BY 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0971",
+  "local": {
+   "large": "/images/large/wel_0971.webp",
+   "small": "/images/small/wel_0971.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 227,
+   "small_kb": 57,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Glavin_Family_Chapel%2C_Babson_College_-_IMG_0409.JPG?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Glavin_Family_Chapel%2C_Babson_College_-_IMG_0409.JPG?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Glavin Family Chapel at Babson College",
+  "author": "Daderot",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Glavin_Family_Chapel%2C_Babson_College_-_IMG_0409.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Daderot, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0972",
+  "local": {
+   "large": "/images/large/wel_0972.webp",
+   "small": "/images/small/wel_0972.webp",
+   "width": 960,
+   "height": 1280,
+   "large_kb": 362,
+   "small_kb": 69,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/World_peace_plaque%2C_Babson_College_-_IMG_0393.JPG?width=500",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/World_peace_plaque%2C_Babson_College_-_IMG_0393.JPG?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The world peace stone at Babson College",
+  "author": "Daderot",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:World_peace_plaque%2C_Babson_College_-_IMG_0393.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Daderot, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0973",
+  "local": {
+   "large": "/images/large/wel_0973.webp",
+   "small": "/images/small/wel_0973.webp",
+   "width": 851,
+   "height": 1280,
+   "large_kb": 94,
+   "small_kb": 34,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Meb_Keflezighi_in_2014_Boston_Marathon.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Meb_Keflezighi_in_2014_Boston_Marathon.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Meb Keflezighi in Wellesley, April 21, 2014",
+  "author": "Gr5",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Meb_Keflezighi_in_2014_Boston_Marathon.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Gr5, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0974",
+  "local": {
+   "large": "/images/large/wel_0974.webp",
+   "small": "/images/small/wel_0974.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 230,
+   "small_kb": 51,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Bardwell_Auditorium_-_Dana_Hall_School_-_Wellesley%2C_MA_-_DSC03038.JPG?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Bardwell_Auditorium_-_Dana_Hall_School_-_Wellesley%2C_MA_-_DSC03038.JPG?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Bardwell Auditorium at the Dana Hall School",
+  "author": "Daderot",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Bardwell_Auditorium_-_Dana_Hall_School_-_Wellesley%2C_MA_-_DSC03038.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Daderot, CC0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0975",
+  "local": {
+   "large": "/images/large/wel_0975.webp",
+   "small": "/images/small/wel_0975.webp",
+   "width": 631,
+   "height": 800,
+   "large_kb": 25,
+   "small_kb": 16,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/LaurenceEBunker1a.jpg?width=631",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/LaurenceEBunker1a.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Colonel Laurence Bunker, about 1970",
+  "author": "Harry S. Truman Library",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:LaurenceEBunker1a.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Harry S. Truman Library, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0976",
+  "local": {
+   "large": "/images/large/wel_0976.webp",
+   "small": "/images/small/wel_0976.webp",
+   "width": 1024,
+   "height": 680,
+   "large_kb": 119,
+   "small_kb": 49,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/WellesleyMA_CongChurch_Cemetery.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/WellesleyMA_CongChurch_Cemetery.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The cemetery behind the Wellesley Village Church",
+  "author": "Magicpiano",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:WellesleyMA_CongChurch_Cemetery.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Magicpiano, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0977",
+  "local": {
+   "large": "/images/large/wel_0977.webp",
+   "small": "/images/small/wel_0977.webp",
+   "width": 1200,
+   "height": 1193,
+   "large_kb": 202,
+   "small_kb": 79,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac_Sprague_Memorial_Tower_Wellesley_MA_02.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac_Sprague_Memorial_Tower_Wellesley_MA_02.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Isaac Sprague Memorial Tower",
+  "author": "Jameslwoodward",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Isaac_Sprague_Memorial_Tower_Wellesley_MA_02.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Jameslwoodward, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0978",
+  "local": {
+   "large": "/images/large/wel_0978.webp",
+   "small": "/images/small/wel_0978.webp",
+   "width": 1280,
+   "height": 785,
+   "large_kb": 281,
+   "small_kb": 75,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_Hills_Branch_Library_MA_01.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_Hills_Branch_Library_MA_01.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Wellesley Hills Branch Library",
+  "author": "Jameslwoodward",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wellesley_Hills_Branch_Library_MA_01.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Jameslwoodward, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0979",
+  "local": {
+   "large": "/images/large/wel_0979.webp",
+   "small": "/images/small/wel_0979.webp",
+   "width": 393,
+   "height": 273,
+   "large_kb": 6,
+   "small_kb": 5,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Floor_plan_of_Wellesley_Hills_station%2C_1887.png?width=390",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Floor_plan_of_Wellesley_Hills_station%2C_1887.png?width=390",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Floor plan of Wellesley Hills station, 1887",
+  "author": "E. Eldon Deane",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Floor_plan_of_Wellesley_Hills_station%2C_1887.png",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "E. Eldon Deane, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0980",
+  "local": {
+   "large": "/images/large/wel_0980.webp",
+   "small": "/images/small/wel_0980.webp",
+   "width": 748,
+   "height": 1004,
+   "large_kb": 52,
+   "small_kb": 23,
+   "cropped": true,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Colleges_and_Universities_-Wellesley_College_-_Woman%27s_Land_Army_Worker_in_Uniform._Miss_Zela_Knowlton%2C_one_of_the_Wellesley_College_girls_in_the_Woman%27s_Land_Army_Unit_in_her_uniform._The_course_includes_agricul%28...%29_-_NARA_-_26430156.jpg?width=250",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Colleges_and_Universities_-Wellesley_College_-_Woman%27s_Land_Army_Worker_in_Uniform._Miss_Zela_Knowlton%2C_one_of_the_Wellesley_College_girls_in_the_Woman%27s_Land_Army_Unit_in_her_uniform._The_course_includes_agricul%28...%29_-_NARA_-_26430156.jpg?width=250",
+   "max_width": 250,
+   "first_view": "center"
+  },
+  "caption": "Zela Knowlton in her Woman's Land Army uniform, 1918",
+  "author": "International Film Service, National Archives",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Colleges_and_Universities_-Wellesley_College_-_Woman%27s_Land_Army_Worker_in_Uniform._Miss_Zela_Knowlton%2C_one_of_the_Wellesley_College_girls_in_the_Woman%27s_Land_Army_Unit_in_her_uniform._The_course_includes_agricul%28...%29_-_NARA_-_26430156.jpg",
+  "local_changes": "Cropped to the photograph, resized, and converted to WebP",
+  "credit_line": "International Film Service, National Archives, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0981",
+  "local": {
+   "large": "/images/large/wel_0981.webp",
+   "small": "/images/small/wel_0981.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 151,
+   "small_kb": 33,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Grid_batteries_at_Wellesley_Municipal_Light_Plant_August_2026.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Grid_batteries_at_Wellesley_Municipal_Light_Plant_August_2026.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Batteries at the Wellesley Municipal Light Plant, August 2026",
+  "author": "4300streetcar",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Grid_batteries_at_Wellesley_Municipal_Light_Plant_August_2026.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "4300streetcar, CC BY 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0982",
+  "local": {
+   "large": "/images/large/wel_0982.webp",
+   "small": "/images/small/wel_0982.webp",
+   "width": 1024,
+   "height": 680,
+   "large_kb": 185,
+   "small_kb": 73,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/CochituateAqueduct_NearWellesleyCollege.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/CochituateAqueduct_NearWellesleyCollege.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Cochituate Aqueduct north of Wellesley College",
+  "author": "Magicpiano",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:CochituateAqueduct_NearWellesleyCollege.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Magicpiano, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0983",
+  "local": {
+   "large": "/images/large/wel_0983.webp",
+   "small": "/images/small/wel_0983.webp",
+   "width": 1280,
+   "height": 815,
+   "large_kb": 360,
+   "small_kb": 53,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Elm_Bank%2C_Wellesley%2C_Mass_%2871319%29.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Elm_Bank%2C_Wellesley%2C_Mass_%2871319%29.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The mansion at Elm Bank on an old postcard",
+  "author": "Tichnor Bros",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Elm_Bank%2C_Wellesley%2C_Mass_%2871319%29.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Tichnor Bros, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0984",
+  "local": {
+   "large": "/images/large/wel_0984.webp",
+   "small": "/images/small/wel_0984.webp",
+   "width": 743,
+   "height": 1115,
+   "large_kb": 64,
+   "small_kb": 27,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/1907_Boston_Marathon_map_%28Boston_Sunday_Post%2C_April_14%2C_1907%29.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/1907_Boston_Marathon_map_%28Boston_Sunday_Post%2C_April_14%2C_1907%29.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Boston Marathon course in 1907",
+  "author": "Boston Sunday Post, April 14, 1907",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:1907_Boston_Marathon_map_%28Boston_Sunday_Post%2C_April_14%2C_1907%29.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Boston Sunday Post, April 14, 1907, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0985",
+  "local": {
+   "large": "/images/large/wel_0985.webp",
+   "small": "/images/small/wel_0985.webp",
+   "width": 500,
+   "height": 320,
+   "large_kb": 23,
+   "small_kb": 22,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Amtrak_423_at_Wellesley%2C_1970s.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Amtrak_423_at_Wellesley%2C_1970s.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "An Amtrak train at Wellesley station in the 1970s",
+  "author": "Hikki Nagasaki",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Amtrak_423_at_Wellesley%2C_1970s.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Hikki Nagasaki, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0986",
+  "local": {
+   "large": "/images/large/wel_0986.webp",
+   "small": "/images/small/wel_0986.webp",
+   "width": 1920,
+   "height": 1318,
+   "large_kb": 600,
+   "small_kb": 66,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/1891_%28circa%29_Map_showing_drives_from_the_Walker-Gordon_Laboratory%2C_203_Claredon_St.%2C_Boston%2C_to_the_Laboratory_Farm_in_Wellesley%2C_Massachusetts%2C_by_Geo._H._Walker_%26_Co%2C_from_the_Digital_Commonwealth_-_commonwealth_wd376694j.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/1891_%28circa%29_Map_showing_drives_from_the_Walker-Gordon_Laboratory%2C_203_Claredon_St.%2C_Boston%2C_to_the_Laboratory_Farm_in_Wellesley%2C_Massachusetts%2C_by_Geo._H._Walker_%26_Co%2C_from_the_Digital_Commonwealth_-_commonwealth_wd376694j.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The way from Boston to the Walker-Gordon farm",
+  "author": "Geo. H. Walker & Co",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:1891_%28circa%29_Map_showing_drives_from_the_Walker-Gordon_Laboratory%2C_203_Claredon_St.%2C_Boston%2C_to_the_Laboratory_Farm_in_Wellesley%2C_Massachusetts%2C_by_Geo._H._Walker_%26_Co%2C_from_the_Digital_Commonwealth_-_commonwealth_wd376694j.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Geo. H. Walker & Co, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0987",
+  "local": {
+   "large": "/images/large/wel_0987.webp",
+   "small": "/images/small/wel_0987.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 175,
+   "small_kb": 38,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_College_Wang_Campus_Center.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_College_Wang_Campus_Center.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Lulu Chow Wang Campus Center at Wellesley College",
+  "author": "Jared and Corin",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wellesley_College_Wang_Campus_Center.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Jared and Corin, CC BY-SA 2.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0988",
+  "local": {
+   "large": "/images/large/wel_0988.webp",
+   "small": "/images/small/wel_0988.webp",
+   "width": 640,
+   "height": 480,
+   "large_kb": 40,
+   "small_kb": 38,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Senatebus1.jpg?width=640",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Senatebus1.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The bus between MIT and Wellesley College, 2006",
+  "author": "Isopropyl",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Senatebus1.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Isopropyl, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0989",
+  "local": {
+   "large": "/images/large/wel_0989.webp",
+   "small": "/images/small/wel_0989.webp",
+   "width": 1280,
+   "height": 668,
+   "large_kb": 157,
+   "small_kb": 38,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/A_poem_in_trees%2C_Hunnewell%27s_ground%27s%2C_Wellesley%2C_Mass.%2C_U.S.A%2C_by_Underwood_%26_Underwood.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/A_poem_in_trees%2C_Hunnewell%27s_ground%27s%2C_Wellesley%2C_Mass.%2C_U.S.A%2C_by_Underwood_%26_Underwood.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "'A Poem in Trees,' the Hunnewell gardens",
+  "author": "Underwood & Underwood",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:A_poem_in_trees%2C_Hunnewell%27s_ground%27s%2C_Wellesley%2C_Mass.%2C_U.S.A%2C_by_Underwood_%26_Underwood.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Underwood & Underwood, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0990",
+  "local": {
+   "large": "/images/large/wel_0990.webp",
+   "small": "/images/small/wel_0990.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 245,
+   "small_kb": 58,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Houghton_Memorial_Chapel_-_Wellesley_College_-_DSC09615.JPG?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Houghton_Memorial_Chapel_-_Wellesley_College_-_DSC09615.JPG?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The Houghton Memorial Chapel at Wellesley College",
+  "author": "Daderot",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Houghton_Memorial_Chapel_-_Wellesley_College_-_DSC09615.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Daderot, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0991",
+  "local": {
+   "large": "/images/large/wel_0991.webp",
+   "small": "/images/small/wel_0991.webp",
+   "width": 432,
+   "height": 430,
+   "large_kb": 24,
+   "small_kb": 24,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellsley_College_Non_Ministrari_Se_Ministrare.png?width=432",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellsley_College_Non_Ministrari_Se_Ministrare.png?width=432",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The motto of Wellesley College on a library bookplate",
+  "author": "E. W. Kemble",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wellsley_College_Non_Ministrari_Se_Ministrare.png",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "E. W. Kemble, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0992",
+  "local": {
+   "large": "/images/large/wel_0992.webp",
+   "small": "/images/small/wel_0992.webp",
+   "width": 1280,
+   "height": 961,
+   "large_kb": 237,
+   "small_kb": 57,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Team_Hoyt_April_16%2C_2012.JPG?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Team_Hoyt_April_16%2C_2012.JPG?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Dick and Rick Hoyt in the 2012 Boston Marathon",
+  "author": "Ericshawwhite",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Team_Hoyt_April_16%2C_2012.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Ericshawwhite, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0993",
+  "local": {
+   "large": "/images/large/wel_0993.webp",
+   "small": "/images/small/wel_0993.webp",
+   "width": 722,
+   "height": 669,
+   "large_kb": 96,
+   "small_kb": 73,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_College_1881.JPG?width=722",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellesley_College_1881.JPG?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Wellesley College around 1881",
+  "author": "Moses King",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wellesley_College_1881.JPG",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Moses King, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0994",
+  "local": {
+   "large": "/images/large/wel_0994.webp",
+   "small": "/images/small/wel_0994.webp",
+   "width": 895,
+   "height": 541,
+   "large_kb": 15,
+   "small_kb": 10,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Coman_and_Bates_photos.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Coman_and_Bates_photos.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Katharine Coman and Katharine Lee Bates",
+  "author": "Unknown photographer",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Coman_and_Bates_photos.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Unknown photographer, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0995",
+  "local": {
+   "large": "/images/large/wel_0995.webp",
+   "small": "/images/small/wel_0995.webp",
+   "width": 1280,
+   "height": 848,
+   "large_kb": 174,
+   "small_kb": 44,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/2019_Boston_Marathon_Women_Pack_1.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/2019_Boston_Marathon_Women_Pack_1.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Runners near Wellesley Square, April 15, 2019",
+  "author": "Gr5555",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:2019_Boston_Marathon_Women_Pack_1.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Gr5555, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0996",
+  "local": {
+   "large": "/images/large/wel_0996.webp",
+   "small": "/images/small/wel_0996.webp",
+   "width": 1280,
+   "height": 960,
+   "large_kb": 370,
+   "small_kb": 77,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Little_Free_Library%2C_Wellesley_MA.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Little_Free_Library%2C_Wellesley_MA.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "A Little Free Library in Wellesley, November 2022",
+  "author": "John Phelan",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Little_Free_Library%2C_Wellesley_MA.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "John Phelan, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0997",
+  "local": {
+   "large": "/images/large/wel_0997.webp",
+   "small": "/images/small/wel_0997.webp",
+   "width": 1178,
+   "height": 792,
+   "large_kb": 83,
+   "small_kb": 29,
+   "cropped": true,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Colleges_and_Universities_-Wellesley_College_-_Wellesley_Girls_Work_for_Red_Cross._Girls_of_the_Red_Cross_Wellesley_Unit%2C_making_bandages_in_the_%22Barn%22_at_the_college_-_NARA_-_26430146.jpg?width=1000",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Colleges_and_Universities_-Wellesley_College_-_Wellesley_Girls_Work_for_Red_Cross._Girls_of_the_Red_Cross_Wellesley_Unit%2C_making_bandages_in_the_%22Barn%22_at_the_college_-_NARA_-_26430146.jpg?width=500",
+   "max_width": null,
+   "first_view": "center"
+  },
+  "caption": "Red Cross workers outside at Wellesley College, 1917 or 1918",
+  "author": "National Archives",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Colleges_and_Universities_-Wellesley_College_-_Wellesley_Girls_Work_for_Red_Cross._Girls_of_the_Red_Cross_Wellesley_Unit%2C_making_bandages_in_the_%22Barn%22_at_the_college_-_NARA_-_26430146.jpg",
+  "local_changes": "Cropped to the photograph, resized, and converted to WebP",
+  "credit_line": "National Archives, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0998",
+  "local": {
+   "large": "/images/large/wel_0998.webp",
+   "small": "/images/small/wel_0998.webp",
+   "width": 1280,
+   "height": 1102,
+   "large_kb": 83,
+   "small_kb": 25,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Tatyana_McFadden.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Tatyana_McFadden.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Tatyana McFadden in the 2021 Boston Marathon",
+  "author": "Gr5555",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Tatyana_McFadden.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Gr5555, CC BY 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_0999",
+  "local": {
+   "large": "/images/large/wel_0999.webp",
+   "small": "/images/small/wel_0999.webp",
+   "width": 371,
+   "height": 499,
+   "large_kb": 8,
+   "small_kb": 7,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Marshall_Livingston_Perrin_%28Official_Reg._%26_Dir._of_Women%27s_Clubs_in_America%2C_1913%29.png?width=371",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Marshall_Livingston_Perrin_%28Official_Reg._%26_Dir._of_Women%27s_Clubs_in_America%2C_1913%29.png?width=371",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "Marshall Livingston Perrin in 1913",
+  "author": "Unknown photographer",
+  "license": "Public domain",
+  "license_url": null,
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Marshall_Livingston_Perrin_%28Official_Reg._%26_Dir._of_Women%27s_Clubs_in_America%2C_1913%29.png",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Unknown photographer, Public domain, via Wikimedia Commons"
+ },
+ {
+  "id": "wel_1000",
+  "local": {
+   "large": "/images/large/wel_1000.webp",
+   "small": "/images/small/wel_1000.webp",
+   "width": 1280,
+   "height": 1106,
+   "large_kb": 6,
+   "small_kb": 2,
+   "cropped": false,
+   "first_view": "full"
+  },
+  "web": {
+   "large": "https://commons.wikimedia.org/wiki/Special:FilePath/9_40_PM_-_full_moon_imitating_a_crescent_%282281352424%29.jpg?width=1280",
+   "small": "https://commons.wikimedia.org/wiki/Special:FilePath/9_40_PM_-_full_moon_imitating_a_crescent_%282281352424%29.jpg?width=500",
+   "max_width": null,
+   "first_view": "full"
+  },
+  "caption": "The moon from Wellesley Hills, 9:40 p.m., February 20, 2008",
+  "author": "Eric Kilby",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source_name": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:9_40_PM_-_full_moon_imitating_a_crescent_%282281352424%29.jpg",
+  "local_changes": "Resized and converted to WebP",
+  "credit_line": "Eric Kilby, CC BY-SA 2.0, via Wikimedia Commons"
+ }
+]
