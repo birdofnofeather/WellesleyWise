@@ -124,15 +124,15 @@ Keep this simple. The player only plays, and the game does the rest.
 
 ## 7. Player feedback that improves the game
 
-At the bottom of every answer reveal, show the quiet line "Something wrong with this question?" with four one-tap choices: **Wrong answer**, **Confusing**, **Inappropriate**, and **Picture or map problem**. Show the last one only for questions with a picture or map. After a tap, say "Thanks! We'll check it." and offer an optional one-line comment. This must never stop the game or its timer. Players can also flag from the list at the end of the game.
+At the bottom of every answer reveal, show the quiet line "Something wrong with this question?" with four one-tap choices: **Wrong answer**, **Confusing**, **Inappropriate**, and **Broken**. Broken means that something did not work, such as a picture, the map, a button, or the timer. Show all four on every question. After a tap, say "Thanks! We'll check it." and offer an optional one-line comment. This must never stop the game or its timer. Players can also flag from the list at the end of the game.
 
 - Give each player a private anonymous ID. Count one flag for each player and question. Accept a flag only from a player who was given that question.
 - After one flag, do not show the question to that player again.
 - After two different players flag it, choose it half as often for everyone.
 - After three different players flag it, for any reasons, retire it from every mode automatically. Rooms already in progress finish normally. Do not change old scores.
-- Save each reason, comment, and time. Devices get the list of retired questions each time they connect.
+- Save each reason, comment, and time. For Broken, also save the question type, the device type, and the app version, so that I can tell a bad question from an app fault. Devices get the list of retired questions each time they connect.
 
-**Private review page at `/admin`:** only I can open it. Show retired questions first, then flagged ones, each with the full question, answer, source link, picture, reasons, and comments. Give me three buttons: **Restore** (clears the count, but keeps the history), **Keep retired**, and **Retire now**. Let me hide a leaderboard name and download the reports as a CSV file. Check my access on the server, and never through a hidden link or a password in the code. Read my email address from a backend secret named `ADMIN_EMAIL`. Finish the build first, and then ask me to set it.
+**Private review page at `/admin`:** only I can open it. Show retired questions first, then flagged ones, each with the full question, answer, source link, picture, reasons, and comments. Let me filter by reason, and restore all questions retired only for Broken at once after a fault is fixed. For each question, give me three buttons: **Restore** (clears the count, but keeps the history), **Keep retired**, and **Retire now**. Let me hide a leaderboard name and download the reports as a CSV file. Check my access on the server, and never through a hidden link or a password in the code. Read my email address from a backend secret named `ADMIN_EMAIL`. Finish the build first, and then ask me to set it.
 
 ## 8. Quality rules
 
