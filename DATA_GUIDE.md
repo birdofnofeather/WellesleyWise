@@ -13,7 +13,6 @@ This guide explains the files for WellesleyWise, a trivia game about Wellesley, 
 | `public/images/large/` | The same pictures, up to 1,280 pixels. Eight maps and drawings can be up to 1,920 pixels. Total: 30 MB. |
 | `public/map/wellesley_map.webp` | The town map without names, 2,400 by 1,992 pixels (340 KB). `wellesley_map.svg` is the same map as a drawing. |
 | `public/map/map_limits.json` | The map limits, and the formula that turns latitude and longitude into a place on the map |
-| `public/sounds/` | 14 short MP3 sounds, 0.3 MB in total. They were made for this game and need no credit. |
 
 Do not write new questions, and do not change the text, the answers, or the credits.
 
@@ -84,20 +83,3 @@ Credits are required by the picture licenses.
 - After the answer, show `caption_after_answer` and `credit_line` below the picture. Link the credit line to `source_url`. If `license_url` is not empty, also link the license name to it.
 - Add a page named "Picture credits". List every entry in `image_credits.json` with its caption, author, license, and source. If you use the files in the app, also show `local_changes`. The licenses require it.
 - On every map, show "© OpenStreetMap contributors" with a link to https://www.openstreetmap.org/copyright.
-
-## Sounds
-
-| File | When to play it |
-|---|---|
-| `tap` | A button press |
-| `lock_in` | A player locks in an answer |
-| `player_joined` | A player enters a room |
-| `correct`, `wrong` | The result of an answer |
-| `streak` | Three or more right answers in a row |
-| `reveal` | The answer appears |
-| `countdown_10` | The last 10 seconds, when one player remains. The heartbeat gets faster in the last 3 seconds. |
-| `lightning` | The Lightning Round starts |
-| `confetti` | A confetti burst |
-| `winner` | The final podium |
-| `train_whistle`, `clock_chime` | The `train` and `clock_tower` scenes |
-| `sleigh_bells` | The holiday edition |

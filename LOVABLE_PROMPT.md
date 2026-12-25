@@ -4,13 +4,13 @@ Start building now, in this message. Do not stop at a plan and do not ask me que
 
 ## 1. Get the real content first
 
-All content is finished and fact-checked: 1,000 questions, 171 pictures in two sizes, one town map, picture credits, and 14 sounds. It is in this public repository: https://github.com/birdofnofeather/WellesleyWise
+All content is finished and fact-checked: 1,000 questions, 171 pictures in two sizes, one town map, and picture credits. It is in this public repository: https://github.com/birdofnofeather/WellesleyWise
 
 1. Download https://codeload.github.com/birdofnofeather/WellesleyWise/tar.gz/refs/heads/main and copy everything in its `public/` folder into this project's `public/` folder. Read `DATA_GUIDE.md` in the repository. It explains every field.
 2. If you cannot download the archive, download the files one at a time. `FILES.txt` in the repository lists every address.
-3. If you cannot download at all, use the files that I attached. Load pictures and sounds while the game runs from `https://raw.githubusercontent.com/birdofnofeather/WellesleyWise/main/public/...`.
+3. If you cannot download at all, use the files that I attached. Load pictures while the game runs from `https://raw.githubusercontent.com/birdofnofeather/WellesleyWise/main/public/...`.
 
-Never write, reword, or invent a question, answer, fact, or credit. Never use sample questions. Server code must import `questions.json` directly. Do not retype the questions into the database. In the phone app, bundle the questions, map, and sounds. Load the small pictures from the website, keep them on the phone after the first load, and load a game's pictures before that game starts.
+Never write, reword, or invent a question, answer, fact, or credit. Never use sample questions. Server code must import `questions.json` directly. Do not retype the questions into the database. In the phone app, bundle the questions, the map, and the sounds that you make. Load the small pictures from the website, keep them on the phone after the first load, and load a game's pictures before that game starts.
 
 ## 2. The feeling
 
@@ -39,7 +39,19 @@ Draw one consistent set of flat, colorful vector illustrations in code. Do not g
 
 **Scenes that fit the question:** before the answer, use only a background for the question's `category`. After the answer, use the question's `scene` field to animate a matching moment. For example, `train` sends a train across the screen, `trolley` rings a trolley past, `clock_tower` chimes, `lake` ripples, `globe` spins, `marathon` brings a cheering crowd, and `snow` drops a flurry. `DATA_GUIDE.md` lists all 18 scenes. Never show the scene before the answer, because it can give a hint.
 
-**Holiday edition:** from December 1 through January 15 each year, in New York time, turn on a Christmas theme automatically. Add soft snow behind the content, lights on Town Hall and the clock tower, a Santa hat and scarf for Topie, snowflake confetti, and `sleigh_bells` at the start of a game. Text must stay easy to read. Settings has a switch to turn it off.
+**Sounds:** make all the sounds yourself. The repository has none. Create a matching set with one character: warm, playful, and a little old-fashioned, like a town fair meets a game show. Make short, original sounds, save them as small audio files in the project, and use the same files on the website and in the phone app. Do not use recordings or music that belong to someone else. Make these:
+
+- a button tap, an answer locking in, and a friend joining a room
+- a bright right answer that climbs in pitch as a streak grows, and a soft, kind wrong answer
+- a quick build-up before the reveal, a confetti pop, and a big fanfare for the winner
+- a 10-second heartbeat countdown that gets faster in the last three seconds
+- a crack of thunder for the Lightning Round
+- a train whistle, a trolley bell, a clock chime, and a cheering crowd for the matching scenes
+- sleigh bells for the holiday edition
+
+Keep them at a similar volume, and never let two loud sounds play over each other.
+
+**Holiday edition:** from December 1 through January 15 each year, in New York time, turn on a Christmas theme automatically. Add soft snow behind the content, lights on Town Hall and the clock tower, a Santa hat and scarf for Topie, snowflake confetti, and sleigh bells at the start of a game. Text must stay easy to read. Settings has a switch to turn it off.
 
 ## 4. One game: 10 questions, about five minutes
 
@@ -100,7 +112,7 @@ Ten questions are one complete game with a winner. Settings can change the level
 - One tap creates a room with a four-letter code, a link, and a QR code. A friend opens the link or types the code, enters a nickname, and is in. Give each player a random landmark picture that they can change. Website and phone app players can share a room.
 - Any player in the room can start the game when at least two are there. Someone who joins late starts with the next question.
 - Everyone sees the same question at the same time. Small player pictures show who has locked in, but not what they chose.
-- **The 10-second rule:** when all active players except one have answered and more than 10 seconds remain, cut the time to exactly 10 seconds. Show a large countdown to everyone, and play `countdown_10`. If the last player does not lock in before 0, they get 0 points for that question and the game moves on. This also applies with two players. When everyone has answered, reveal at once.
+- **The 10-second rule:** when all active players except one have answered and more than 10 seconds remain, cut the time to exactly 10 seconds. Show a large countdown to everyone, and play the heartbeat countdown. If the last player does not lock in before 0, they get 0 points for that question and the game moves on. This also applies with two players. When everyone has answered, reveal at once.
 - The reveal stays for 10 seconds. Then the next question starts by itself. It starts sooner if everyone taps **Ready**.
 - After each reveal, show the live ranking with rows that slide past each other. Name one round star, such as Fastest Finger, Closest Pin, or Only One Who Knew It. The only player with a right answer in a group of three or more gets 300 extra points.
 - Before question 10, each player has 8 seconds to tap one of three buttons: **Play it safe**, **Bet half**, or **All in**. A right answer adds the bet to the score. A wrong answer subtracts it. No tap means safe. Solo games have no bet.
@@ -155,7 +167,7 @@ Then test the running game and fix every problem that you find:
 4. Two players in separate browser windows join one room and finish a game. After one answers, the other gets exactly 10 seconds. If that player does nothing, they get 0 points and the game continues.
 5. A player reloads the page during a group game and returns with the same score.
 6. Three different players flag one question. It never appears again, and its reasons are on the review page. **Restore** brings it back.
-7. Fun is silent and calm. Extra Fun has sounds and celebrations. The holiday theme turns on for December 25 and off for January 16.
+7. Fun is silent and calm. Extra Fun has sounds and celebrations, and every sound in section 3 plays on the website and in the phone app. The holiday theme turns on for December 25 and off for January 16.
 8. Solo play still works when the backend cannot be reached.
 9. One player finishes three solo games and sees 30 different questions. Two players then finish two group games in one room. No question repeats for either player, and the crown count is right.
 

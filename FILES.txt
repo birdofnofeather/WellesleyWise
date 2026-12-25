@@ -346,17 +346,3 @@ https://raw.githubusercontent.com/birdofnofeather/WellesleyWise/main/public/imag
 https://raw.githubusercontent.com/birdofnofeather/WellesleyWise/main/public/map/map_limits.json
 https://raw.githubusercontent.com/birdofnofeather/WellesleyWise/main/public/map/wellesley_map.svg
 https://raw.githubusercontent.com/birdofnofeather/WellesleyWise/main/public/map/wellesley_map.webp
-https://raw.githubusercontent.com/birdofnofeather/WellesleyWise/main/public/sounds/clock_chime.mp3
-https://raw.githubusercontent.com/birdofnofeather/WellesleyWise/main/public/sounds/confetti.mp3
-https://raw.githubusercontent.com/birdofnofeather/WellesleyWise/main/public/sounds/correct.mp3
-https://raw.githubusercontent.com/birdofnofeather/WellesleyWise/main/public/sounds/countdown_10.mp3
-https://raw.githubusercontent.com/birdofnofeather/WellesleyWise/main/public/sounds/lightning.mp3
-https://raw.githubusercontent.com/birdofnofeather/WellesleyWise/main/public/sounds/lock_in.mp3
-https://raw.githubusercontent.com/birdofnofeather/WellesleyWise/main/public/sounds/player_joined.mp3
-https://raw.githubusercontent.com/birdofnofeather/WellesleyWise/main/public/sounds/reveal.mp3
-https://raw.githubusercontent.com/birdofnofeather/WellesleyWise/main/public/sounds/sleigh_bells.mp3
-https://raw.githubusercontent.com/birdofnofeather/WellesleyWise/main/public/sounds/streak.mp3
-https://raw.githubusercontent.com/birdofnofeather/WellesleyWise/main/public/sounds/tap.mp3
-https://raw.githubusercontent.com/birdofnofeather/WellesleyWise/main/public/sounds/train_whistle.mp3
-https://raw.githubusercontent.com/birdofnofeather/WellesleyWise/main/public/sounds/winner.mp3
-https://raw.githubusercontent.com/birdofnofeather/WellesleyWise/main/public/sounds/wrong.mp3
