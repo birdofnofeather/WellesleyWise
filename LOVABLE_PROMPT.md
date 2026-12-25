@@ -33,7 +33,7 @@ Draw one consistent set of flat, colorful vector illustrations in code. Do not g
 - The Hunnewell gardens with their clipped trees, beside Lake Waban (`wel_0250`, `wel_0989`)
 - The giant Babson globe (`wel_0525`)
 - The Waban Arches (`wel_0324`), Galen Stone Tower (`wel_0914`), a Wellesley Square trolley (`wel_0724`), and an old railroad station (`wel_0774`)
-- An open book and a flower, inspired by the town seal. Do not copy the official seal, and do not use weapons or Native American imagery.
+- The parts of the town seal (`wel_0124`): an open book, a flower, arrows, and a tomahawk. These are optional small details, for example in badges or borders. Draw them simply and with respect, never as weapons in use. Do not copy the whole official seal.
 
 **Mascot:** Topie, a cheerful clipped garden tree with eyes, inspired by the Hunnewell gardens. Topie thinks during questions, dances after right answers, and shrugs kindly after wrong ones. Topie is this game's own character. Do not use any school or college logo or mascot.
 
@@ -56,7 +56,15 @@ Draw one consistent set of flat, colorful vector illustrations in code. Do not g
 | 9 | `two_truths_one_lie` | hard |
 | 10, Final Question, double points | `multiple_choice` or `visual_detective` | expert |
 
-Settings can change the level or the category. If no unused question fits, use another type or a near level. Do not repeat a question that a player has seen until the matching ones run out. Never put two questions in one game if one lists the other in `avoid_with`. Skip retired questions.
+Ten questions are one complete game with a winner. Settings can change the level or the category. Never put two questions in one game if one lists the other in `avoid_with`. Skip retired questions.
+
+**Fresh questions:** the bank holds about 100 games with no repeats. Protect that.
+
+- Record every question that a player sees, in every mode, on the device and in the backend.
+- Solo: choose only unseen questions. If none fits the table, try a near level first, and then another type, before you repeat anything.
+- Group: choose questions that nobody in the room has seen. If that is not possible, choose the ones that the fewest players have seen, and then the ones seen longest ago.
+- When a player has seen every question that fits, bring back the ones they got wrong first, and then the ones seen longest ago. Do not repeat a question within 60 days if any other choice exists.
+- Choose the Daily Challenge questions seven days ahead, starting with the ones that the fewest players have seen. Keep them out of the other modes until their day has passed.
 
 **Timers:** 20 seconds for `multiple_choice` and `visual_detective`, 25 for `two_truths_one_lie`, 40 for `chronological_order`, 45 for `map_pin_drop`, and 60 for `category_connect`. Start the timer only when the question and its picture are on the screen, with a limit of three seconds for loading. Solo players can turn on **No timer** in settings. Those games give no speed points and do not enter the leaderboard.
 
@@ -77,17 +85,17 @@ Settings can change the level or the category. If no unused question fits, use a
 - `category_connect`: 175 for each group. All four groups also earns speed points.
 - From the third right answer in a row, add 100 for each one and light the streak flame. For this rule, only a full score on the question counts as right.
 
-**After each answer:** show right or wrong, the correct answer, the points, and a card named "Did you know?" with `did_you_know`. Add the picture caption and credit when there is a picture, and a small link to the source. A heart saves the fact. The feedback buttons in section 6 are at the bottom.
+**After each answer:** show right or wrong, the correct answer, the points, and a card named "Did you know?" with `did_you_know`. Add the picture caption and credit when there is a picture, and a small link to the source. A heart saves the fact. The feedback buttons in section 7 are at the bottom.
 
-**After the game:** a podium, the score, accuracy, best streak, a list of all 10 questions with answers, **Play again**, and **Share**. Share makes a short text with colored squares for right and wrong, the score, and a link. It must not reveal any answer.
+**After the game:** a podium, the score, accuracy, best streak, a list of all 10 questions with answers, one large **Play again** button, and **Share**. Play again starts at once with new questions. Share makes a short text with colored squares for right and wrong, the score, and a link. It must not reveal any answer.
 
 ## 5. Ways to play
 
-**Solo:** keep the player's best score, total games, accuracy, and town rank on the device and in the backend. Ranks depend on total right answers: Newcomer (0), Commuter Rail Regular (25), Town Meeting Member (100), Select Board Chair (300), Town Historian (600). Solo works without internet, but offline scores do not enter the leaderboard.
+**Solo:** keep the player's best score, total games, accuracy, and town rank on the device and in the backend. Ranks depend on how many different questions the player has answered right: Newcomer (0), Commuter Rail Regular (25), Town Meeting Member (100), Select Board Chair (300), Town Historian (600), Wellesley Legend (900). During a game, a slim line shows if the player is ahead of or behind the pace of their own best game. A new best score gets the biggest celebration in the app. Solo works without internet, but offline scores do not enter the leaderboard.
 
-**Daily Challenge:** everyone gets the same 10 questions each day, New York time. Only the first try counts for the daily leaderboard.
+**Daily Challenge:** everyone gets the same 10 questions each day, New York time. Each player gets one try. Show how many days in a row they have played. One missed day in a week does not break the run.
 
-**Play with friends, 2 to 20 players, each on their own phone or computer:**
+**Play with friends, 2 to 20 players.** Each person uses their own iPhone, Android phone, tablet, or computer. They can be in the same room or in different cities:
 
 - One tap creates a room with a four-letter code, a link, and a QR code. A friend opens the link or types the code, enters a nickname, and is in. Give each player a random landmark picture that they can change. Website and phone app players can share a room.
 - Any player in the room can start the game when at least two are there. Someone who joins late starts with the next question.
@@ -96,17 +104,29 @@ Settings can change the level or the category. If no unused question fits, use a
 - The reveal stays for 10 seconds. Then the next question starts by itself. It starts sooner if everyone taps **Ready**.
 - After each reveal, show the live ranking with rows that slide past each other. Name one round star, such as Fastest Finger, Closest Pin, or Only One Who Knew It. The only player with a right answer in a group of three or more gets 300 extra points.
 - Before question 10, each player has 8 seconds to tap one of three buttons: **Play it safe**, **Bet half**, or **All in**. A right answer adds the bet to the score. A wrong answer subtracts it. No tap means safe. Solo games have no bet.
-- **Play again** keeps the same room together with new questions.
+- **Play again** keeps everyone in the same room for another game with new questions. There is no fixed number of games. The room lasts as long as people want to play. A small crown count next to each name shows how many games that player has won in this room. Friends can join or leave between games. When someone taps **Finish**, show the final crown count and name the champion of the night. Close a room after 30 minutes without activity.
+
+**Challenge a friend:** after any solo game, one tap on **Challenge a friend** shares a link such as "I scored 8,200. Can you beat me?" The friend plays the same 10 questions at any time. Then both see the two scores side by side, and **Rematch** starts a new set. Mark any question that the friend had already seen, and keep these scores off the leaderboard.
 
 **The server runs every room.** Store the current question, its start time, and its end time in the backend. The server checks answers, gives points, applies the 10-second rule in one database transaction, and moves the game forward. No player's device is the host, so the game continues if any phone sleeps or leaves. Any connected device can ask the server to move on when time is up, and the server does it only once. Correct each device's clock against the server. If the live connection drops, check the room every two seconds. A player who returns gets their place and score back. A player who is gone for 10 seconds becomes "away" and does not hold up the others. Do not send the right answer to other devices through the room before the reveal.
 
-**Leaderboard:** it is permanent and has the tabs Today's Challenge, This Week, All Time, and Neighborhoods. Rank each player by their best single game. Leave out bets and the 300-point group bonus, so that solo and group games compare fairly. The server calculates every ranked score. After the first finished game, ask once, "Which part of town do you cheer for?" Offer Wellesley Hills, Wellesley Square, Lower Falls, Wellesley Farms, Cliff Estates, The Fells, Just visiting, and Skip. A neighborhood appears when it has three players, and its score is their average best score. Block rude nicknames, including common letter swaps.
+**Leaderboard:** it is permanent and has the tabs Today's Challenge, This Week, All Time, and Neighborhoods. Rank each player by their best single game. Leave out bets and the 300-point group bonus, so that solo and group games compare fairly. The server calculates every ranked score. After the first finished game, ask once, "Which part of town do you cheer for?" Offer Wellesley Hills, Wellesley Square, Lower Falls, Wellesley Farms, Cliff Estates, The Fells, Just visiting, and Skip. A neighborhood appears when it has three players, and its score is their average best score. Always show the player's own place and the points they need to pass the person just above them. This Week starts again each Monday, so new players have a chance. Block rude nicknames, including common letter swaps.
 
-## 6. Player feedback that improves the game
+## 6. Reasons to come back
+
+Keep this simple. The player only plays, and the game does the rest.
+
+- **Town Knowledge:** one friendly page shows 10 landmark badges, one for each category. Each badge fills with color as the player answers more of its 100 questions right, for example "Lakes and Parks: 37 of 100". Use these names: Before 1881, Becoming a Town, Neighborhoods and Estates, Lakes and Parks, Wellesley College, Babson and Schools, Writers and Stars, Trains and Shops, Modern Times, and Picture Detective. They follow the category order in `DATA_GUIDE.md`.
+- **Beat your best:** the home screen shows the player's best score next to **Play now**.
+- **One nudge at a time:** after a game, show only the most exciting message, such as a new best, a badge that is almost full, or a rival who is 120 points ahead. Never show a stack of pop-ups.
+- **Second device:** settings can show a short, one-time code that moves the same progress to another phone or computer. No account is needed.
+- Use no coins, shops, lives, ads, or penalties for time away. Do not ask for notifications.
+
+## 7. Player feedback that improves the game
 
 At the bottom of every answer reveal, show the quiet line "Something wrong with this question?" with four one-tap choices: **Wrong answer**, **Confusing**, **Inappropriate**, and **Picture or map problem**. Show the last one only for questions with a picture or map. After a tap, say "Thanks! We'll check it." and offer an optional one-line comment. This must never stop the game or its timer. Players can also flag from the list at the end of the game.
 
-- Give each device a private anonymous ID. Count one flag for each player and question. Accept a flag only from a player who was given that question.
+- Give each player a private anonymous ID. Count one flag for each player and question. Accept a flag only from a player who was given that question.
 - After one flag, do not show the question to that player again.
 - After two different players flag it, choose it half as often for everyone.
 - After three different players flag it, for any reasons, retire it from every mode automatically. Rooms already in progress finish normally. Do not change old scores.
@@ -114,7 +134,7 @@ At the bottom of every answer reveal, show the quiet line "Something wrong with 
 
 **Private review page at `/admin`:** only I can open it. Show retired questions first, then flagged ones, each with the full question, answer, source link, picture, reasons, and comments. Give me three buttons: **Restore** (clears the count, but keeps the history), **Keep retired**, and **Retire now**. Let me hide a leaderboard name and download the reports as a CSV file. Check my access on the server, and never through a hidden link or a password in the code. Read my email address from a backend secret named `ADMIN_EMAIL`. Finish the build first, and then ask me to set it.
 
-## 7. Quality rules
+## 8. Quality rules
 
 - Design for a phone 390 pixels wide first. Then make good layouts for tablets and computers. Nothing may scroll sideways, and the answers must fit on a phone screen without a hunt.
 - The website works in current Safari, Chrome, Edge, and Firefox, and can be installed. Prepare sound on the first tap, because browsers block it before then.
@@ -123,9 +143,9 @@ At the bottom of every answer reveal, show the quiet line "Something wrong with 
 - Collect no email addresses, locations, or contact lists from players. Add a simple privacy page and support page for the app stores.
 - Add a "Picture credits" page from `image_credits.json`. Show "© OpenStreetMap contributors" on every map. Add the line "An independent game, not connected with the Town of Wellesley or any school or college."
 
-## 8. Build order and final test
+## 9. Build order and final test
 
-Build in this order, so that the game is playable at each step: content, solo game with all six question types, website and phone app screens, group play, leaderboard and daily challenge, feedback and review page, Extra Fun and holiday edition. Complete all of them.
+Build in this order, so that the game is playable at each step: content, solo game with all six question types, website and phone app screens, group play, leaderboard, daily challenge, and friend challenge, reasons to come back, feedback and review page, Extra Fun and holiday edition. Complete all of them.
 
 Then test the running game and fix every problem that you find:
 
@@ -137,5 +157,6 @@ Then test the running game and fix every problem that you find:
 6. Three different players flag one question. It never appears again, and its reasons are on the review page. **Restore** brings it back.
 7. Fun is silent and calm. Extra Fun has sounds and celebrations. The holiday theme turns on for December 25 and off for January 16.
 8. Solo play still works when the backend cannot be reached.
+9. One player finishes three solo games and sees 30 different questions. Two players then finish two group games in one room. No question repeats for either player, and the crown count is right.
 
 At the end, tell me in plain words what works, what does not, and exactly what I must do next. I do not write code.
